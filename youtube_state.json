@@ -226,7 +226,6 @@
         "5HWe2iG6kUk"
     ],
     "@jemlettuce": [
-        "b1o1HxsvaAU",
         "zk07H27qrHk",
         "-duGMke0vQc",
         "lT7I8xeEQ1c",
@@ -245,7 +244,8 @@
         "cm9Z3fwe4mI",
         "qWo_3sZtyGA",
         "msoTdNb3owQ",
-        "FlUaGrQb3Rc"
+        "FlUaGrQb3Rc",
+        "gaOIdDUcgb4"
     ],
     "@forindividuals": [
         "lg8W2SpQpbA",
@@ -330,7 +330,6 @@
         "7wzkjLEIRqI"
     ],
     "@dr.matthewnagra": [
-        "P5dNfb6M8GU",
         "A_Vwt88-F4w",
         "0rsI2CmjfMs",
         "6m5koMJHf7U",
@@ -349,7 +348,8 @@
         "oyINr9OA2RE",
         "H-JcbN6H-98",
         "EPImD9O35HE",
-        "Bqa6BygIQIQ"
+        "Bqa6BygIQIQ",
+        "FpdoSzOYiw4"
     ],
     "@loebjeremy": [
         "WtfI8bnX_nE",
@@ -401,7 +401,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "F8AC9iNK7tM",
         "LplUvirjiIU",
         "g-jDajsiQnE",
         "0KuksZ04DLM",
@@ -420,7 +419,8 @@
         "P9vtOOQzw-w",
         "X7D4_DLpbyw",
         "ougcJvo-Fc8",
-        "w5mstJW7uUI"
+        "w5mstJW7uUI",
+        "VtxMluYeu_c"
     ],
     "@earthtomanar": [
         "tk6bvpQn0Cg",
@@ -942,7 +942,20 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "gaOIdDUcgb4": {
+            "message": "Hey <@&1399648272125267978> **Jem Lettuce** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=gaOIdDUcgb4",
+            "sent_at": 1795885402.60778
+        },
+        "VtxMluYeu_c": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=VtxMluYeu_c",
+            "sent_at": 1795885405.4134638
+        },
+        "FpdoSzOYiw4": {
+            "message": "Hey <@&1399648272125267978> **Dr. Matthew Nagra, ND** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=FpdoSzOYiw4",
+            "sent_at": 1795885405.4155273
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
