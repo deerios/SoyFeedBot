@@ -65,7 +65,6 @@
         "ixn1MJbZRLo"
     ],
     "@VirtuePostMortem": [
-        "i9ZPuGsZ-G0",
         "6_pKer5fN7E",
         "G1PzfnM4fdI",
         "eqH3HyGdfl8",
@@ -84,7 +83,8 @@
         "PcZKBcgULFk",
         "fzDp7jW0trU",
         "xNZ3UKiygBE",
-        "cD2YzcvJB94"
+        "cD2YzcvJB94",
+        "kV3mrf6vqEY"
     ],
     "@iloveveganpvssy": [
         "cUjBN4wAjVI",
@@ -166,7 +166,6 @@
         "FIYktbRJtJU"
     ],
     "@ThatChipGuy": [
-        "jbnYxa-eA0c",
         "jXIDDkoCIkA",
         "I4E53JWl_EY",
         "uyOIKAiri3g",
@@ -185,7 +184,8 @@
         "ieENUl7cJNQ",
         "GkCDtJFjauk",
         "KnHDm1FmjHg",
-        "YR9XPkqU7bc"
+        "YR9XPkqU7bc",
+        "Pmd9GJqZ_jA"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -942,7 +942,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "kV3mrf6vqEY": {
+            "message": "Hey <@&1399648272125267978> **Virtue PostMortem** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=kV3mrf6vqEY",
+            "sent_at": 1795968090.0163724
+        },
+        "Pmd9GJqZ_jA": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=Pmd9GJqZ_jA",
+            "sent_at": 1795968092.9545853
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
