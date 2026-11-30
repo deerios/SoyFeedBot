@@ -204,7 +204,6 @@
         "SJBL785v7NM"
     ],
     "@VeganStonerLady": [
-        "k-ukK3xP99k",
         "j7YZHGcmS0Y",
         "zXGfoRn5nnQ",
         "y5SgzvOTaCQ",
@@ -223,7 +222,8 @@
         "5HWe2iG6kUk",
         "2KVPebw0EpY",
         "vJfBq3L-Oo8",
-        "knvVEBl2DQ0"
+        "knvVEBl2DQ0",
+        "43VYiUO0RpA"
     ],
     "@jemlettuce": [
         "zk07H27qrHk",
@@ -264,7 +264,6 @@
         "O-th5I6s6cA"
     ],
     "@vegangaze": [
-        "yZC-Xg411KE",
         "tCeVbUhkGrM",
         "ibPw1rTxnOA",
         "rWpdYmouPeU",
@@ -283,7 +282,8 @@
         "JZYfblSTrGc",
         "oDWv7M07Vo4",
         "VXKRSaMbsoQ",
-        "PhTXNNVlmVE"
+        "PhTXNNVlmVE",
+        "5xkbrJcfL6s"
     ],
     "@AxelBertilDahlstr\u00f6m": [
         "zMavuQlZOz4",
@@ -923,7 +923,7 @@
             "-WjkRB4udys"
         ]
     },
-    "_last_shorts_check": 1796043693.8646214,
+    "_last_shorts_check": 1796045496.3827763,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -945,7 +945,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "43VYiUO0RpA": {
+            "message": "Hey <@&1399648272125267978> **Vegan Stoner Lady** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=43VYiUO0RpA",
+            "sent_at": 1796045491.5429149
+        },
+        "5xkbrJcfL6s": {
+            "message": "Hey <@&1399648272125267978> **Vegan Gaze** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=5xkbrJcfL6s",
+            "sent_at": 1796045493.146985
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
