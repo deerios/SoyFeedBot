@@ -922,7 +922,7 @@
             "ndcuUETJ0QI"
         ]
     },
-    "_last_shorts_check": 1796028688.5673552,
+    "_last_shorts_check": 1796030489.937729,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -944,7 +944,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "d9ItwJBUQC8": {
+            "message": "Hey <@&1399648272125267978> **Alex Activism** is going to be live soon!\nhttps://www.youtube.com/watch?v=d9ItwJBUQC8",
+            "sent_at": 1796030486.7708635
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -993,7 +998,6 @@
         "ugDirAaSJGo"
     ],
     "@alex.activism": [
-        "d5uQLCeS97M",
         "FVvdpstm99I",
         "-WjkRB4udys",
         "58I205y4-ug",
@@ -1012,6 +1016,7 @@
         "oo1vVBUZfdA",
         "oQYI5zzlTXE",
         "7vYIca5YdKA",
-        "tS3x7dn3klM"
+        "tS3x7dn3klM",
+        "d9ItwJBUQC8"
     ]
 }
