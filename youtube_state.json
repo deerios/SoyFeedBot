@@ -144,7 +144,6 @@
         "KGvamNQR0GY"
     ],
     "@plantgeezer": [
-        "gqbQzKjJk5g",
         "oTSKoQyle_U",
         "TT29fRUbkY0",
         "rAnqyFTAmdQ",
@@ -163,7 +162,8 @@
         "GIJCAAdmGkE",
         "2denKef3MYM",
         "iaBQv8rxT0M",
-        "FIYktbRJtJU"
+        "FIYktbRJtJU",
+        "m48r9ldedmQ"
     ],
     "@ThatChipGuy": [
         "jXIDDkoCIkA",
@@ -922,7 +922,7 @@
             "ndcuUETJ0QI"
         ]
     },
-    "_last_shorts_check": 1796030489.937729,
+    "_last_shorts_check": 1796032891.1360915,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -944,7 +944,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "m48r9ldedmQ": {
+            "message": "Hey <@&1399648272125267978> **Plant Geezer** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=m48r9ldedmQ",
+            "sent_at": 1796032888.121621
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
