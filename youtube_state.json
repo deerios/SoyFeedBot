@@ -402,7 +402,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "5cbevy2R5oo",
         "Hy-06EULDF0",
         "rNAgM4hG8uk",
         "j5Yg4WBrYqc",
@@ -421,7 +420,8 @@
         "tgmIdX6gxlM",
         "TbZM8wiSZHk",
         "L9ZW-nfPOvA",
-        "-C6RaT63h4c"
+        "-C6RaT63h4c",
+        "rMMyaPjDa-Q"
     ],
     "@earthtomanar": [
         "tk6bvpQn0Cg",
@@ -919,10 +919,11 @@
             "_tK_V4Ase7g",
             "act-44Td25g",
             "kCrNtdmILLs",
-            "ndcuUETJ0QI"
+            "ndcuUETJ0QI",
+            "-WjkRB4udys"
         ]
     },
-    "_last_shorts_check": 1796035282.6183107,
+    "_last_shorts_check": 1796037088.2433202,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -944,7 +945,20 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "rMMyaPjDa-Q": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=rMMyaPjDa-Q",
+            "sent_at": 1796037081.3464632
+        },
+        "x8tOjEto9cE": {
+            "message": "Hey <@&1399648272125267978> **Alex Activism** started a livestream now!\nhttps://www.youtube.com/watch?v=x8tOjEto9cE",
+            "sent_at": 1796037082.4695609
+        },
+        "-WjkRB4udys": {
+            "message": "Hey <@&1399648272125267978> **Alex Activism** uploaded a new YouTube Short!\nhttps://www.youtube.com/watch?v=-WjkRB4udys",
+            "sent_at": 1796037086.2403114
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -993,7 +1007,6 @@
         "ugDirAaSJGo"
     ],
     "@alex.activism": [
-        "58I205y4-ug",
         "4MkeyWlsZ4o",
         "RpWYY5vYQ-M",
         "lPwgd93-UeI",
@@ -1012,6 +1025,7 @@
         "tS3x7dn3klM",
         "d9ItwJBUQC8",
         "5HOeAVu2csA",
-        "MKlxTZHzQE4"
+        "MKlxTZHzQE4",
+        "x8tOjEto9cE"
     ]
 }
