@@ -753,7 +753,8 @@
             "zKBaYb5VwFA",
             "w_unOWiXBio",
             "9IdJXryZN5E",
-            "X8P-n5cs6-A"
+            "X8P-n5cs6-A",
+            "ehIAqInCtZ0"
         ],
         "@dr.matthewnagra": [
             "vzWsULCNuXI",
@@ -924,7 +925,7 @@
             "-WjkRB4udys"
         ]
     },
-    "_last_shorts_check": 1796082689.6360195,
+    "_last_shorts_check": 1796085096.7649179,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -946,7 +947,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "ehIAqInCtZ0": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** uploaded a new YouTube Short!\nhttps://www.youtube.com/watch?v=ehIAqInCtZ0",
+            "sent_at": 1796085094.7634068
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
