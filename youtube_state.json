@@ -519,7 +519,8 @@
         "0KjqLqMKdBU",
         "TCz2NnoyhAQ",
         "LRyJRbrLtnA",
-        "W5wQ7sz9Yxo"
+        "W5wQ7sz9Yxo",
+        "bc2Yyd-xpZ0"
     ],
     "@HazVegan": [
         "9nPdK-Yc6y4",
@@ -948,7 +949,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "bc2Yyd-xpZ0": {
+            "message": "Hey <@&1399648272125267978> **John ARA** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=bc2Yyd-xpZ0",
+            "sent_at": 1796240485.4184594
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
