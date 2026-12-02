@@ -43,7 +43,6 @@
         "@alex.activism": "UUkt_xPHf-962JL5fRwLzoIQ"
     },
     "@DannyIshay": [
-        "gInvDtjRA-M",
         "8DvmZEQSJs0",
         "U0ojuQIdLO8",
         "XFUuzep6Ogo",
@@ -62,7 +61,8 @@
         "lUrKpg6TSyU",
         "jC_QnemKgIQ",
         "jTKcQAQ5sH4",
-        "qPhJP5Xl-20"
+        "qPhJP5Xl-20",
+        "W8ukLsKCnw8"
     ],
     "@VirtuePostMortem": [
         "G7LZGek_4xE",
@@ -403,7 +403,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "2LJp6EOvlCA",
         "8v_iHqFk1B0",
         "tgmIdX6gxlM",
         "TbZM8wiSZHk",
@@ -422,7 +421,8 @@
         "gMKlpSmCOfY",
         "dDPM26_eIoA",
         "BN2UDAtmXIA",
-        "J1eliJM6Moo"
+        "J1eliJM6Moo",
+        "k-CbubxQ4dI"
     ],
     "@earthtomanar": [
         "1_E8lj7Pv2Y",
@@ -947,7 +947,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "W8ukLsKCnw8": {
+            "message": "Hey <@&1399648272125267978> **Danny Ishay** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=W8ukLsKCnw8",
+            "sent_at": 1796230897.5834088
+        },
+        "k-CbubxQ4dI": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=k-CbubxQ4dI",
+            "sent_at": 1796230898.4514282
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
