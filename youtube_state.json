@@ -43,7 +43,6 @@
         "@alex.activism": "UUkt_xPHf-962JL5fRwLzoIQ"
     },
     "@DannyIshay": [
-        "FKPrJ_3zUk4",
         "gInvDtjRA-M",
         "8DvmZEQSJs0",
         "U0ojuQIdLO8",
@@ -62,7 +61,8 @@
         "ixn1MJbZRLo",
         "lUrKpg6TSyU",
         "jC_QnemKgIQ",
-        "jTKcQAQ5sH4"
+        "jTKcQAQ5sH4",
+        "qPhJP5Xl-20"
     ],
     "@VirtuePostMortem": [
         "eqH3HyGdfl8",
@@ -265,7 +265,6 @@
         "Q-B_OkLPMVQ"
     ],
     "@vegangaze": [
-        "SLPRkZ7HKiA",
         "7yQ71m_LSf8",
         "PdF_Nov656E",
         "6KbyL3fcufs",
@@ -284,7 +283,8 @@
         "5xkbrJcfL6s",
         "TPwS_dzW-xY",
         "60TM5qsfOxw",
-        "M17h6wVV2I8"
+        "M17h6wVV2I8",
+        "WETJvjqQ-mc"
     ],
     "@AxelBertilDahlstr\u00f6m": [
         "zMavuQlZOz4",
@@ -947,7 +947,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "qPhJP5Xl-20": {
+            "message": "Hey <@&1399648272125267978> **Danny Ishay** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=qPhJP5Xl-20",
+            "sent_at": 1796223692.5506196
+        },
+        "WETJvjqQ-mc": {
+            "message": "Hey <@&1399648272125267978> **Vegan Gaze** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=WETJvjqQ-mc",
+            "sent_at": 1796223694.2883205
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
