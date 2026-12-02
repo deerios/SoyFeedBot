@@ -353,7 +353,6 @@
         "PCEVCPTUnzg"
     ],
     "@loebjeremy": [
-        "VSS2D2sqHJk",
         "t6wwjhv2bTY",
         "QYb4WTHwTWU",
         "mv4RtWGtE1k",
@@ -372,7 +371,8 @@
         "Ra-JrmkjvSc",
         "Ww7rJ0Wr-wI",
         "KyKoya-e7pw",
-        "QfEYunrbo_s"
+        "QfEYunrbo_s",
+        "dj31ZYYVF7Q"
     ],
     "@JasonGutt": [
         "Ze4suB6b-Rk",
@@ -925,7 +925,7 @@
             "-WjkRB4udys"
         ]
     },
-    "_last_shorts_check": 1796186482.1161206,
+    "_last_shorts_check": 1796188286.7424643,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -947,7 +947,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "dj31ZYYVF7Q": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** started a livestream now!\nhttps://www.youtube.com/watch?v=dj31ZYYVF7Q",
+            "sent_at": 1796188283.6766324
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
