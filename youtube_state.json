@@ -354,7 +354,6 @@
         "Wm9kHZwdKAc"
     ],
     "@loebjeremy": [
-        "mv4RtWGtE1k",
         "GgRvOSuykpU",
         "HUM1IqdtXYY",
         "ZRrR4iRsjS0",
@@ -373,7 +372,8 @@
         "QfEYunrbo_s",
         "dj31ZYYVF7Q",
         "a5e-Kw1PV2w",
-        "yjf4yqIULa4"
+        "yjf4yqIULa4",
+        "xwYrgDJSC8c"
     ],
     "@JasonGutt": [
         "Ze4suB6b-Rk",
@@ -929,7 +929,7 @@
             "-WjkRB4udys"
         ]
     },
-    "_last_shorts_check": 1796336493.7957633,
+    "_last_shorts_check": 1796338900.606258,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -951,7 +951,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "xwYrgDJSC8c": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** is going to be live soon!\nhttps://www.youtube.com/watch?v=xwYrgDJSC8c",
+            "sent_at": 1796338897.46366
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
