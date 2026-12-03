@@ -426,7 +426,6 @@
         "--mGQBUl9zw"
     ],
     "@earthtomanar": [
-        "1_E8lj7Pv2Y",
         "sPVe1qHMNfA",
         "ZWDAJtBAD50",
         "ymWFMzW3_So",
@@ -445,7 +444,8 @@
         "l7I9IC83Juo",
         "xfajG535tSY",
         "pY20mGraBvE",
-        "rp9Xwm7N4b4"
+        "rp9Xwm7N4b4",
+        "oEHTP7dDle4"
     ],
     "@NoInjusticeLastsForever": [
         "XNl26ZyParY",
@@ -951,7 +951,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "oEHTP7dDle4": {
+            "message": "Hey <@&1399648272125267978> **manar** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=oEHTP7dDle4",
+            "sent_at": 1796322082.4442992
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
