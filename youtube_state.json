@@ -43,7 +43,6 @@
         "@alex.activism": "UUkt_xPHf-962JL5fRwLzoIQ"
     },
     "@DannyIshay": [
-        "U0ojuQIdLO8",
         "XFUuzep6Ogo",
         "PqXQoSeKYAo",
         "nP2asf4UYYA",
@@ -62,7 +61,8 @@
         "jTKcQAQ5sH4",
         "qPhJP5Xl-20",
         "W8ukLsKCnw8",
-        "piBonsinUzE"
+        "piBonsinUzE",
+        "bkRycUF4VSo"
     ],
     "@VirtuePostMortem": [
         "UnJ99zCeb7I",
@@ -929,7 +929,7 @@
             "-WjkRB4udys"
         ]
     },
-    "_last_shorts_check": 1796318491.1219869,
+    "_last_shorts_check": 1796320913.2729318,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -951,7 +951,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "bkRycUF4VSo": {
+            "message": "Hey <@&1399648272125267978> **Danny Ishay** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=bkRycUF4VSo",
+            "sent_at": 1796320909.9403546
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
