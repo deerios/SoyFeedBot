@@ -146,7 +146,6 @@
         "RSEnaBgpDFA"
     ],
     "@plantgeezer": [
-        "oApI2TS0FYc",
         "u7h-Lzhqmyg",
         "8fW-dgpFYC8",
         "5NWP5kpVuug",
@@ -165,7 +164,8 @@
         "8cIK8oS6j9M",
         "KrJWXMNBVF0",
         "9XTOwPda3S4",
-        "8_FypXHOLKk"
+        "8_FypXHOLKk",
+        "0vIk22iqRbU"
     ],
     "@ThatChipGuy": [
         "3J6R5-UtTk4",
@@ -405,7 +405,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "7bukMw_LdWo",
         "OGypYwhpTjY",
         "xZR_6UNsMNM",
         "gMKlpSmCOfY",
@@ -424,7 +423,8 @@
         "r6QH1zgjY4g",
         "8-8l21nztmk",
         "TEiNhHlDmd4",
-        "rgtJYYbNnZU"
+        "rgtJYYbNnZU",
+        "Z3uEvPvCDTw"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -953,7 +953,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "0vIk22iqRbU": {
+            "message": "Hey <@&1399648272125267978> **Plant Geezer** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=0vIk22iqRbU",
+            "sent_at": 1796415092.1065593
+        },
+        "Z3uEvPvCDTw": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=Z3uEvPvCDTw",
+            "sent_at": 1796415093.4234765
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
