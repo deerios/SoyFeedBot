@@ -169,7 +169,6 @@
         "0VD0mEO9pIk"
     ],
     "@ThatChipGuy": [
-        "vQ4bxtlhqQo",
         "O5oELdOP9Og",
         "r5_DgioFpqs",
         "1QXI6UF82xo",
@@ -188,7 +187,8 @@
         "IN4gVrRLYNc",
         "fxpz2hx_SpM",
         "e0h7eWVNsmM",
-        "XvZml3nR38U"
+        "XvZml3nR38U",
+        "kFDZChgFxQk"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -208,7 +208,6 @@
         "bsijOB-C6j4"
     ],
     "@VeganStonerLady": [
-        "ciVZ-NtprFs",
         "mkqhXb8jbnY",
         "2gsS90PWnc4",
         "QkFIcmR2O0Y",
@@ -227,7 +226,8 @@
         "UXXUDjUdnIE",
         "go455qN-NYM",
         "HEArUReH9kk",
-        "LgWp--Ln3Pc"
+        "LgWp--Ln3Pc",
+        "Ce_ESZwm2Jg"
     ],
     "@jemlettuce": [
         "lT7I8xeEQ1c",
@@ -933,7 +933,7 @@
             "7kx8ikML5_g"
         ]
     },
-    "_last_shorts_check": 1796475094.6350794,
+    "_last_shorts_check": 1796477488.6553674,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -955,7 +955,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "kFDZChgFxQk": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=kFDZChgFxQk",
+            "sent_at": 1796477484.0240912
+        },
+        "Ce_ESZwm2Jg": {
+            "message": "Hey <@&1399648272125267978> **Vegan Stoner Lady** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=Ce_ESZwm2Jg",
+            "sent_at": 1796477485.6080027
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
