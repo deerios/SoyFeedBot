@@ -357,7 +357,6 @@
         "sR5FNMFSPT8"
     ],
     "@loebjeremy": [
-        "HUM1IqdtXYY",
         "ZRrR4iRsjS0",
         "yXRMpKwfGG4",
         "ib3PKHl7UJw",
@@ -376,7 +375,8 @@
         "a5e-Kw1PV2w",
         "yjf4yqIULa4",
         "xwYrgDJSC8c",
-        "SDhZs-sV8Wo"
+        "SDhZs-sV8Wo",
+        "08X0cli1oLM"
     ],
     "@JasonGutt": [
         "Ze4suB6b-Rk",
@@ -955,7 +955,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "08X0cli1oLM": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=08X0cli1oLM",
+            "sent_at": 1796499687.3372662
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
