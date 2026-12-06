@@ -270,7 +270,6 @@
         "Q-B_OkLPMVQ"
     ],
     "@vegangaze": [
-        "4gcROIPSRuM",
         "cnAoy8vLjvg",
         "hadnl6uRo1s",
         "GfqPUBTs6OE",
@@ -289,7 +288,8 @@
         "JbglTptxCAQ",
         "20aB4bC_drk",
         "Ovj6SGmtZbw",
-        "COoRSsOAdN4"
+        "COoRSsOAdN4",
+        "9NI7vbVrIJM"
     ],
     "@AxelBertilDahlstr\u00f6m": [
         "uQoNwQLnKdY",
@@ -408,7 +408,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "npa7ZHMVp44",
         "--mGQBUl9zw",
         "EoOmWgQ3YxU",
         "wKQDvYa6m3k",
@@ -427,7 +426,8 @@
         "-OaAMapP-NU",
         "IgfB3RJU-s8",
         "pPwbiQFWAuI",
-        "eWoUXIBXI0c"
+        "eWoUXIBXI0c",
+        "ldYtFMBP8Bk"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -957,7 +957,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "ldYtFMBP8Bk": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=ldYtFMBP8Bk",
+            "sent_at": 1796576490.2126565
+        },
+        "9NI7vbVrIJM": {
+            "message": "Hey <@&1399648272125267978> **Vegan Gaze** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=9NI7vbVrIJM",
+            "sent_at": 1796576491.2375548
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
