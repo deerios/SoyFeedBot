@@ -102,7 +102,8 @@
         "4ctaHnBUb_U",
         "2NXNJJbND_I",
         "8Ibz8wotRBg",
-        "i4ySAzLMvPw"
+        "i4ySAzLMvPw",
+        "HL_tKwJnZbU"
     ],
     "@jadeforjustice": [
         "kYB_OBYy3C4",
@@ -938,7 +939,7 @@
             "7kx8ikML5_g"
         ]
     },
-    "_last_shorts_check": 1796685087.2572603,
+    "_last_shorts_check": 1796687490.042217,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -960,7 +961,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "HL_tKwJnZbU": {
+            "message": "Hey <@&1399648272125267978> **Heri \u24cb** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=HL_tKwJnZbU",
+            "sent_at": 1796687486.812016
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
