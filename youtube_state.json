@@ -232,7 +232,6 @@
         "atanLXtticE"
     ],
     "@jemlettuce": [
-        "rH0HgtB6VVA",
         "JZ29AKdxmuM",
         "-ZwKc5GFukw",
         "5QAAbyCZyug",
@@ -251,7 +250,8 @@
         "gaOIdDUcgb4",
         "3qVj-Iv3DfQ",
         "rGtsJcedcGI",
-        "7hzVTeqSkLE"
+        "7hzVTeqSkLE",
+        "SJtmuP_H6oI"
     ],
     "@forindividuals": [
         "lg8W2SpQpbA",
@@ -409,7 +409,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "TEiNhHlDmd4",
         "rgtJYYbNnZU",
         "Z3uEvPvCDTw",
         "FgsWi_ZwTGY",
@@ -428,7 +427,8 @@
         "9xfrITINVe4",
         "d7BEmcs8xiM",
         "HBWbKXJpjrQ",
-        "Roez-GDPv4E"
+        "Roez-GDPv4E",
+        "XJhgMUbbQzw"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -937,7 +937,7 @@
             "7kx8ikML5_g"
         ]
     },
-    "_last_shorts_check": 1796661088.7917113,
+    "_last_shorts_check": 1796662895.7655308,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -959,7 +959,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "SJtmuP_H6oI": {
+            "message": "Hey <@&1399648272125267978> **Jem Lettuce** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=SJtmuP_H6oI",
+            "sent_at": 1796662890.8849099
+        },
+        "XJhgMUbbQzw": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=XJhgMUbbQzw",
+            "sent_at": 1796662891.6489255
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
