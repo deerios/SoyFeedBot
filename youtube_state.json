@@ -506,7 +506,6 @@
         "@alex.activism": "Alex Activism"
     },
     "@John.AR.Activism": [
-        "xi33Y0upES8",
         "y1uXB_jd40o",
         "YGAK3PP172U",
         "SD4viEqmdgs",
@@ -525,7 +524,8 @@
         "TCz2NnoyhAQ",
         "LRyJRbrLtnA",
         "W5wQ7sz9Yxo",
-        "bc2Yyd-xpZ0"
+        "bc2Yyd-xpZ0",
+        "I2JQzrlHXTE"
     ],
     "@HazVegan": [
         "9nPdK-Yc6y4",
@@ -960,7 +960,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "I2JQzrlHXTE": {
+            "message": "Hey <@&1399648272125267978> **John ARA** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=I2JQzrlHXTE",
+            "sent_at": 1796673087.2809527
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
