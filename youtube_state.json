@@ -360,7 +360,6 @@
         "J3prd-XGtNo"
     ],
     "@loebjeremy": [
-        "zIwsOqUejJg",
         "bJcjkn3VKVM",
         "RNaQ9kvP5wI",
         "9KZXKZy24JQ",
@@ -379,7 +378,8 @@
         "N2tuZqVsTjA",
         "Pu-A9lfD5ZU",
         "7szaeV4iht4",
-        "hgzHaiRLnZA"
+        "hgzHaiRLnZA",
+        "5ucbsAthVSY"
     ],
     "@JasonGutt": [
         "Ze4suB6b-Rk",
@@ -411,7 +411,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "_0pxWzSvGTI",
         "56Gj48Mo-lk",
         "uy1LTmY9izk",
         "-OaAMapP-NU",
@@ -430,7 +429,8 @@
         "Q9UvJMxS3nE",
         "-X9H6vaI9Rg",
         "s6MIkRHXV_8",
-        "isb3vD6FOaM"
+        "isb3vD6FOaM",
+        "tLW2f_2q1JA"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -962,7 +962,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "tLW2f_2q1JA": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=tLW2f_2q1JA",
+            "sent_at": 1796760094.6329327
+        },
+        "5ucbsAthVSY": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=5ucbsAthVSY",
+            "sent_at": 1796760095.3389804
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
