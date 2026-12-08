@@ -411,7 +411,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "BpOT5qtczQc",
         "_0pxWzSvGTI",
         "56Gj48Mo-lk",
         "uy1LTmY9izk",
@@ -430,7 +429,8 @@
         "ABNBfhz3Wmc",
         "Q9UvJMxS3nE",
         "-X9H6vaI9Rg",
-        "s6MIkRHXV_8"
+        "s6MIkRHXV_8",
+        "isb3vD6FOaM"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -962,7 +962,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "isb3vD6FOaM": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=isb3vD6FOaM",
+            "sent_at": 1796749295.045798
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
