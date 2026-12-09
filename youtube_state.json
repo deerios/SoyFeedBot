@@ -235,7 +235,6 @@
         "3rkPKsXH45w"
     ],
     "@jemlettuce": [
-        "-ZwKc5GFukw",
         "5QAAbyCZyug",
         "BVOG6uC85mc",
         "oCSGUjrXzK8",
@@ -254,7 +253,8 @@
         "rGtsJcedcGI",
         "7hzVTeqSkLE",
         "SJtmuP_H6oI",
-        "i1oqIJACr7E"
+        "i1oqIJACr7E",
+        "8fOx543PZ10"
     ],
     "@forindividuals": [
         "lg8W2SpQpbA",
@@ -967,7 +967,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "8fOx543PZ10": {
+            "message": "Hey <@&1399648272125267978> **Jem Lettuce** is going to be live soon!\nhttps://www.youtube.com/watch?v=8fOx543PZ10",
+            "sent_at": 1796842284.6836543
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
