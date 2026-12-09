@@ -150,7 +150,6 @@
         "RSEnaBgpDFA"
     ],
     "@plantgeezer": [
-        "5NWP5kpVuug",
         "krBBE5MNgKM",
         "3ZDPEl8MjKo",
         "Jg83jymtt6Q",
@@ -169,7 +168,8 @@
         "8_FypXHOLKk",
         "0vIk22iqRbU",
         "aCPVkIySVn4",
-        "0VD0mEO9pIk"
+        "0VD0mEO9pIk",
+        "DMRKjO0E5rA"
     ],
     "@ThatChipGuy": [
         "1n3hQwZVNWQ",
@@ -963,7 +963,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "DMRKjO0E5rA": {
+            "message": "Hey <@&1399648272125267978> **Plant Geezer** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=DMRKjO0E5rA",
+            "sent_at": 1796805088.75564
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
