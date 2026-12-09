@@ -269,7 +269,8 @@
         "K1WwjV_CchA",
         "1CCWdwDNFpU",
         "O-th5I6s6cA",
-        "Q-B_OkLPMVQ"
+        "Q-B_OkLPMVQ",
+        "nmOB-DIFdYs"
     ],
     "@vegangaze": [
         "fEF_HvbxqjQ",
@@ -963,7 +964,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "nmOB-DIFdYs": {
+            "message": "Hey <@&1399648272125267978> **Tee** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=nmOB-DIFdYs",
+            "sent_at": 1796827282.920983
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
