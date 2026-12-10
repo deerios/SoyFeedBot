@@ -43,7 +43,6 @@
         "@alex.activism": "UUkt_xPHf-962JL5fRwLzoIQ"
     },
     "@DannyIshay": [
-        "Xvak6rPBXEE",
         "tVPFFQ3_vNw",
         "4bITJbTnCms",
         "ixn1MJbZRLo",
@@ -62,7 +61,8 @@
         "kjPBG_rIMnk",
         "bIEOniV8chw",
         "Ct4dVduXkEk",
-        "qWntlfS8t2U"
+        "qWntlfS8t2U",
+        "XNSuYalpwcE"
     ],
     "@VirtuePostMortem": [
         "1q9tQ7LfxOc",
@@ -642,7 +642,8 @@
         "Dpfkw1fMX6c",
         "_IiZIIaqLXA",
         "yxuKSTfSL5w",
-        "TZzN2A7ciqc"
+        "TZzN2A7ciqc",
+        "bZ38jUPwyR4"
     ],
     "@SoyDaddy1": [
         "dqrDjKbhs7Q",
@@ -946,7 +947,7 @@
             "7kx8ikML5_g"
         ]
     },
-    "_last_shorts_check": 1796913090.8531694,
+    "_last_shorts_check": 1796914900.0504181,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -968,7 +969,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "XNSuYalpwcE": {
+            "message": "Hey <@&1399648272125267978> **Danny Ishay** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=XNSuYalpwcE",
+            "sent_at": 1796914895.5329201
+        },
+        "bZ38jUPwyR4": {
+            "message": "Hey <@&1399648272125267978> **The 40 year old Vegan** is going to be live soon!\nhttps://www.youtube.com/watch?v=bZ38jUPwyR4",
+            "sent_at": 1796914896.8382413
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
