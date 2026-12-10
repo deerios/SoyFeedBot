@@ -576,7 +576,6 @@
         "lCxrHrE6wFM"
     ],
     "@ChaseAvior": [
-        "vhEB9nAXUg8",
         "bYCot2kFki4",
         "KP6VS2gTRSw",
         "qXlIesbCLKI",
@@ -595,7 +594,8 @@
         "5MBHQu61VKg",
         "MJMM0xclqRc",
         "2vo8uLtweps",
-        "rRjVZP3iNGo"
+        "rRjVZP3iNGo",
+        "KqrlboXYCmM"
     ],
     "@VeganTableTalks": [
         "6ih2T8N73JY",
@@ -972,7 +972,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "KqrlboXYCmM": {
+            "message": "Hey <@&1399648272125267978> **Chase Avior** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=KqrlboXYCmM",
+            "sent_at": 1796929292.7144783
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
