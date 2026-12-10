@@ -174,7 +174,6 @@
         "G9hXO-Q2vfM"
     ],
     "@ThatChipGuy": [
-        "9w-66SRz-c0",
         "ieENUl7cJNQ",
         "GkCDtJFjauk",
         "KnHDm1FmjHg",
@@ -193,7 +192,8 @@
         "wBE7smi_1l0",
         "0tjIu93vW1w",
         "goOGWdf2QHA",
-        "0udmNdPsE3k"
+        "0udmNdPsE3k",
+        "HKpiPEs4sy0"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -415,7 +415,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "9xfrITINVe4",
         "d7BEmcs8xiM",
         "HBWbKXJpjrQ",
         "Roez-GDPv4E",
@@ -434,7 +433,8 @@
         "eAZf2MjHAMw",
         "iqrsZXExJaU",
         "C2HjF1KG3X8",
-        "7LKH4OOT3YI"
+        "7LKH4OOT3YI",
+        "0ecphm4gOdw"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -968,7 +968,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "HKpiPEs4sy0": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** is going to be live soon!\nhttps://www.youtube.com/watch?v=HKpiPEs4sy0",
+            "sent_at": 1796901084.7188613
+        },
+        "0ecphm4gOdw": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=0ecphm4gOdw",
+            "sent_at": 1796901085.4942293
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
