@@ -176,7 +176,6 @@
         "G9hXO-Q2vfM"
     ],
     "@ThatChipGuy": [
-        "KnHDm1FmjHg",
         "YR9XPkqU7bc",
         "Pmd9GJqZ_jA",
         "Q3q-EDlty_k",
@@ -195,7 +194,8 @@
         "0udmNdPsE3k",
         "HKpiPEs4sy0",
         "CPt16c0jl_M",
-        "NmHwPiwIO0g"
+        "NmHwPiwIO0g",
+        "dXdatpSg0SA"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -216,7 +216,6 @@
         "yCoujY9xcy0"
     ],
     "@VeganStonerLady": [
-        "YY-6s4u-LGI",
         "M0LPNxy0yb0",
         "k2faNikvkU4",
         "UXXUDjUdnIE",
@@ -235,7 +234,8 @@
         "3rkPKsXH45w",
         "__id-aHLzo0",
         "Oe4U04jLIAA",
-        "nzoxKh5n8U0"
+        "nzoxKh5n8U0",
+        "xg1sVI342Tw"
     ],
     "@jemlettuce": [
         "5QAAbyCZyug",
@@ -984,7 +984,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "xg1sVI342Tw": {
+            "message": "Hey <@&1399648272125267978> **Vegan Stoner Lady** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=xg1sVI342Tw",
+            "sent_at": 1797003085.6836674
+        },
+        "dXdatpSg0SA": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** is going to be live soon!\nhttps://www.youtube.com/watch?v=dXdatpSg0SA",
+            "sent_at": 1797003087.9821181
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
