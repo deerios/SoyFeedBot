@@ -344,7 +344,6 @@
         "bbFP68PvZeg"
     ],
     "@dr.matthewnagra": [
-        "Vfo4U_VXw1E",
         "2hkUUCxKz9I",
         "IR_s9Te9vJ8",
         "xYyhD3Tdx58",
@@ -363,7 +362,8 @@
         "sR5FNMFSPT8",
         "zU7R2x676DM",
         "H07k__t33nM",
-        "J3prd-XGtNo"
+        "J3prd-XGtNo",
+        "pp85gugA0Cc"
     ],
     "@loebjeremy": [
         "bJcjkn3VKVM",
@@ -417,7 +417,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "-X9H6vaI9Rg",
         "s6MIkRHXV_8",
         "isb3vD6FOaM",
         "tLW2f_2q1JA",
@@ -436,7 +435,8 @@
         "7rPbZSY38kY",
         "S9yk7O1TR7Q",
         "hw3Kr1jWJYE",
-        "ZGims0mvg4E"
+        "ZGims0mvg4E",
+        "LEMHvsrhqgo"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -986,9 +986,13 @@
         "9WmN390yoKw"
     ],
     "_pending_verification": {
-        "HXEvqf5ao8M": {
-            "message": "Hey <@&1399648272125267978> **VeganFelek** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=HXEvqf5ao8M",
-            "sent_at": 1797008490.4756358
+        "pp85gugA0Cc": {
+            "message": "Hey <@&1399648272125267978> **Dr. Matthew Nagra, ND** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=pp85gugA0Cc",
+            "sent_at": 1797009085.852141
+        },
+        "LEMHvsrhqgo": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=LEMHvsrhqgo",
+            "sent_at": 1797009087.2375152
         }
     },
     "@raventwtw": [
