@@ -300,7 +300,6 @@
         "NrYL7yfBvVQ"
     ],
     "@AxelBertilDahlstr\u00f6m": [
-        "uQoNwQLnKdY",
         "cLyNpZ7hL74",
         "Lrb0Yy4iZ0I",
         "F6BQtWcgpYo",
@@ -319,7 +318,8 @@
         "CgxXFUL_H2c",
         "4P8XulMwqjo",
         "VteNqXlolt8",
-        "8RPHUR5-Vo4"
+        "8RPHUR5-Vo4",
+        "jk0Cy4LxNKE"
     ],
     "@VeganHeretic": [
         "nqnZgdCXpD8",
@@ -986,7 +986,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "jk0Cy4LxNKE": {
+            "message": "Hey <@&1399648272125267978> **Axel Bertil Dahlstr\u00f6m \u24e5** started a livestream now!\nhttps://www.youtube.com/watch?v=jk0Cy4LxNKE",
+            "sent_at": 1797120683.6931326
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
