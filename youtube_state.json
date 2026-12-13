@@ -344,7 +344,6 @@
         "bbFP68PvZeg"
     ],
     "@dr.matthewnagra": [
-        "2hkUUCxKz9I",
         "IR_s9Te9vJ8",
         "xYyhD3Tdx58",
         "P1RrrqhHBLA",
@@ -363,7 +362,8 @@
         "zU7R2x676DM",
         "H07k__t33nM",
         "J3prd-XGtNo",
-        "pp85gugA0Cc"
+        "pp85gugA0Cc",
+        "NZ99YaQfwlQ"
     ],
     "@loebjeremy": [
         "RNaQ9kvP5wI",
@@ -963,7 +963,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797180082.3553226,
+    "_last_shorts_check": 1797181894.040254,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -986,7 +986,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "NZ99YaQfwlQ": {
+            "message": "Hey <@&1399648272125267978> **Dr. Matthew Nagra, ND** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=NZ99YaQfwlQ",
+            "sent_at": 1797181891.0412047
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
