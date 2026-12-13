@@ -986,7 +986,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "SSMD7p3LCT0": {
+            "message": "Hey <@&1399648272125267978> **Raven TW** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=SSMD7p3LCT0",
+            "sent_at": 1797195689.3632274
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -1002,7 +1007,8 @@
         "PEIzHkq47Tk",
         "CWWbbAjQL3o",
         "ondrImfKf1s",
-        "yJlqM6Idz3Q"
+        "yJlqM6Idz3Q",
+        "SSMD7p3LCT0"
     ],
     "@sustainablysam": [
         "9ZqcZ_gHniE",
