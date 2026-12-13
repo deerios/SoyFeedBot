@@ -963,7 +963,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797184282.747852,
+    "_last_shorts_check": 1797186090.678891,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -986,7 +986,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "DQZOHTeee_s": {
+            "message": "Hey <@&1399648272125267978> **Alex Activism** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=DQZOHTeee_s",
+            "sent_at": 1797186087.3887599
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -1038,7 +1043,6 @@
         "ugDirAaSJGo"
     ],
     "@alex.activism": [
-        "oQYI5zzlTXE",
         "7vYIca5YdKA",
         "tS3x7dn3klM",
         "d9ItwJBUQC8",
@@ -1057,7 +1061,8 @@
         "ZrZ70p1bjj8",
         "Lb56_nZ_wJM",
         "rzFdhDGRApU",
-        "B8iic-Ya_6o"
+        "B8iic-Ya_6o",
+        "DQZOHTeee_s"
     ],
     "@VeganPixieWarrior": [
         "ihjrXpP3XSI",
