@@ -344,7 +344,6 @@
         "bbFP68PvZeg"
     ],
     "@dr.matthewnagra": [
-        "IR_s9Te9vJ8",
         "xYyhD3Tdx58",
         "P1RrrqhHBLA",
         "cQFzEbWA0l4",
@@ -363,7 +362,8 @@
         "H07k__t33nM",
         "J3prd-XGtNo",
         "pp85gugA0Cc",
-        "NZ99YaQfwlQ"
+        "NZ99YaQfwlQ",
+        "IBLoPM5im4Y"
     ],
     "@loebjeremy": [
         "RNaQ9kvP5wI",
@@ -987,7 +987,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "IBLoPM5im4Y": {
+            "message": "Hey <@&1399648272125267978> **Dr. Matthew Nagra, ND** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=IBLoPM5im4Y",
+            "sent_at": 1797354683.918637
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
