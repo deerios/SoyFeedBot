@@ -154,7 +154,6 @@
         "RSEnaBgpDFA"
     ],
     "@plantgeezer": [
-        "Jg83jymtt6Q",
         "Uzp6D6Jj4mE",
         "Z63iGjlNOG8",
         "-Y0FXjSosck",
@@ -173,7 +172,8 @@
         "0VD0mEO9pIk",
         "DMRKjO0E5rA",
         "7FslQNVCRwo",
-        "G9hXO-Q2vfM"
+        "G9hXO-Q2vfM",
+        "GzBDIcSN8Zc"
     ],
     "@ThatChipGuy": [
         "fxpz2hx_SpM",
@@ -987,7 +987,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "GzBDIcSN8Zc": {
+            "message": "Hey <@&1399648272125267978> **Plant Geezer** started a livestream now!\nhttps://www.youtube.com/watch?v=GzBDIcSN8Zc",
+            "sent_at": 1797333082.1366253
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
