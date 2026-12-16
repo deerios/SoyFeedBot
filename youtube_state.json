@@ -110,7 +110,6 @@
         "dJ8SY4EKRTY"
     ],
     "@jadeforjustice": [
-        "8Em9EPNL8fc",
         "LBTPOd0MTqo",
         "x6IDOYbXfuY",
         "4MZlGwnelps",
@@ -129,7 +128,8 @@
         "u5BrQJ85ey0",
         "6jF0jRiqTvw",
         "A3JFNQxFmaQ",
-        "N_w5wJIIn6o"
+        "N_w5wJIIn6o",
+        "RF18BgbMdsw"
     ],
     "@chrisbryantphd": [
         "meIDS9t9UoE",
@@ -544,7 +544,6 @@
         "SexCHLNfgjA"
     ],
     "@VeganFelek": [
-        "8BwlL_TWuik",
         "11ab1RBHPq4",
         "Rk8yGlWBdMQ",
         "lZNc5YZ_PB4",
@@ -563,7 +562,8 @@
         "KmXC7zLf3PE",
         "AyABdxE-4go",
         "HXEvqf5ao8M",
-        "iS1WVLEV27Q"
+        "iS1WVLEV27Q",
+        "raq7wQ9Ki-0"
     ],
     "@BrianLovesBeans": [
         "0LNWrCUCfj0",
@@ -987,7 +987,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "RF18BgbMdsw": {
+            "message": "Hey <@&1399648272125267978> **JadeForJustice** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=RF18BgbMdsw",
+            "sent_at": 1797422486.882282
+        },
+        "raq7wQ9Ki-0": {
+            "message": "Hey <@&1399648272125267978> **VeganFelek** started a livestream now!\nhttps://www.youtube.com/watch?v=raq7wQ9Ki-0",
+            "sent_at": 1797422487.3753083
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
