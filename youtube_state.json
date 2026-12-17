@@ -176,7 +176,6 @@
         "9cvyvSnnJQg"
     ],
     "@ThatChipGuy": [
-        "GSLXZlKecO4",
         "xl7gXlK5498",
         "wBE7smi_1l0",
         "0tjIu93vW1w",
@@ -195,7 +194,8 @@
         "nYNx5Sld9P4",
         "joCC1B7mWX4",
         "0Ot-I1qFn7c",
-        "KBz5bFBKEX0"
+        "KBz5bFBKEX0",
+        "5PCdfESCaqw"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -988,7 +988,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "5PCdfESCaqw": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** is going to be live soon!\nhttps://www.youtube.com/watch?v=5PCdfESCaqw",
+            "sent_at": 1797507080.0681832
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
