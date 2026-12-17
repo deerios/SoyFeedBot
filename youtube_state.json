@@ -44,7 +44,6 @@
         "@VeganPixieWarrior": "UUGdbC_YzWvNBu1feUNysijQ"
     },
     "@DannyIshay": [
-        "P4TYK0xQkCQ",
         "bmLPe1fFqbA",
         "f6RWNLNWx28",
         "6YmLUbZgu_k",
@@ -63,7 +62,8 @@
         "pPcPV8JV16Q",
         "IrCfe64dnPw",
         "YgAWdmlA8Qc",
-        "kmivFX2FKC0"
+        "kmivFX2FKC0",
+        "uMZfaTD5QVE"
     ],
     "@VirtuePostMortem": [
         "cD2YzcvJB94",
@@ -88,7 +88,6 @@
         "JvVt86ffArI"
     ],
     "@iloveveganpvssy": [
-        "icr9kCh-nFQ",
         "Hbb8XInv-Vc",
         "8lyoiVO6VFg",
         "l4e4mxEqvR4",
@@ -107,7 +106,8 @@
         "j4pdbuhYsz8",
         "pzj69BdoEQA",
         "Xi6CnSVl788",
-        "dJ8SY4EKRTY"
+        "dJ8SY4EKRTY",
+        "39WCaJOUtD4"
     ],
     "@jadeforjustice": [
         "jisLjPCgSfw",
@@ -964,7 +964,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797528087.4516284,
+    "_last_shorts_check": 1797530490.0598812,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -988,7 +988,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "39WCaJOUtD4": {
+            "message": "Hey <@&1399648272125267978> **Heri \u24cb** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=39WCaJOUtD4",
+            "sent_at": 1797530486.1582124
+        },
+        "uMZfaTD5QVE": {
+            "message": "Hey <@&1399648272125267978> **Danny Ishay** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=uMZfaTD5QVE",
+            "sent_at": 1797530486.7192972
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
