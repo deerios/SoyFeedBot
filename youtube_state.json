@@ -544,7 +544,6 @@
         "SexCHLNfgjA"
     ],
     "@VeganFelek": [
-        "11ab1RBHPq4",
         "Rk8yGlWBdMQ",
         "lZNc5YZ_PB4",
         "PXFoLJFrc0I",
@@ -563,7 +562,8 @@
         "AyABdxE-4go",
         "HXEvqf5ao8M",
         "iS1WVLEV27Q",
-        "raq7wQ9Ki-0"
+        "raq7wQ9Ki-0",
+        "Pc_Rf0pmaxE"
     ],
     "@BrianLovesBeans": [
         "0LNWrCUCfj0",
@@ -988,7 +988,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "Pc_Rf0pmaxE": {
+            "message": "Hey <@&1399648272125267978> **VeganFelek** started a livestream now!\nhttps://www.youtube.com/watch?v=Pc_Rf0pmaxE",
+            "sent_at": 1797510089.0846193
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
