@@ -110,7 +110,6 @@
         "39WCaJOUtD4"
     ],
     "@jadeforjustice": [
-        "r0afjCThyRg",
         "YSvHLD8kIGA",
         "4H3q57L995g",
         "1IYXXaYUCF8",
@@ -129,7 +128,8 @@
         "nAE-bc7dAlc",
         "FPVN_4sA6FM",
         "N-9jmOuV0RQ",
-        "UsNL1NcieyY"
+        "UsNL1NcieyY",
+        "0o1c5Oh5q9E"
     ],
     "@chrisbryantphd": [
         "meIDS9t9UoE",
@@ -238,7 +238,6 @@
         "frBXs2iDDLs"
     ],
     "@jemlettuce": [
-        "BVOG6uC85mc",
         "oCSGUjrXzK8",
         "R7Gx0G6Yw0M",
         "UoPfsx6lRuw",
@@ -257,7 +256,8 @@
         "SJtmuP_H6oI",
         "i1oqIJACr7E",
         "8fOx543PZ10",
-        "q5OTeFW66fA"
+        "q5OTeFW66fA",
+        "QKu_bvOjeTI"
     ],
     "@forindividuals": [
         "lg8W2SpQpbA",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "0o1c5Oh5q9E": {
+            "message": "Hey <@&1399648272125267978> **JadeForJustice** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=0o1c5Oh5q9E",
+            "sent_at": 1797613294.4077396
+        },
+        "QKu_bvOjeTI": {
+            "message": "Hey <@&1399648272125267978> **Jem Lettuce** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=QKu_bvOjeTI",
+            "sent_at": 1797613295.2954109
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
