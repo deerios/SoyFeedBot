@@ -44,7 +44,6 @@
         "@VeganPixieWarrior": "UUGdbC_YzWvNBu1feUNysijQ"
     },
     "@DannyIshay": [
-        "6YmLUbZgu_k",
         "cTxXgb5WJRw",
         "kjPBG_rIMnk",
         "bIEOniV8chw",
@@ -63,7 +62,8 @@
         "kmivFX2FKC0",
         "uMZfaTD5QVE",
         "m1YKffcOw3I",
-        "WwUEartVEaw"
+        "WwUEartVEaw",
+        "CvkAvvRXjyQ"
     ],
     "@VirtuePostMortem": [
         "kV3mrf6vqEY",
@@ -417,7 +417,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "qZfS55K0xC4",
         "MZjx5mYms-Y",
         "DNqN1esdP6Q",
         "H_wTur3Ygvw",
@@ -436,7 +435,8 @@
         "HBk9-5oYh2A",
         "Gl29coDRa50",
         "84ntCWjT3WU",
-        "quS0w_81RbI"
+        "quS0w_81RbI",
+        "Fq5Fx1_TEcY"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -965,7 +965,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797621706.0569482,
+    "_last_shorts_check": 1797624700.333488,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -990,9 +990,13 @@
         "9WmN390yoKw"
     ],
     "_pending_verification": {
-        "oBoq9kdgpSs": {
-            "message": "Hey <@&1399648272125267978> **John ARA** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=oBoq9kdgpSs",
-            "sent_at": 1797623486.6572871
+        "CvkAvvRXjyQ": {
+            "message": "Hey <@&1399648272125267978> **Danny Ishay** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=CvkAvvRXjyQ",
+            "sent_at": 1797624695.5296166
+        },
+        "Fq5Fx1_TEcY": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=Fq5Fx1_TEcY",
+            "sent_at": 1797624697.2626722
         }
     },
     "@raventwtw": [
