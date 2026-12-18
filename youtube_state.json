@@ -989,7 +989,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "DFw8secJAck": {
+            "message": "Hey <@&1399648272125267978> **Alex Activism** started a livestream now!\nhttps://www.youtube.com/watch?v=DFw8secJAck",
+            "sent_at": 1797592892.5602145
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -1042,7 +1047,6 @@
         "ugDirAaSJGo"
     ],
     "@alex.activism": [
-        "MKlxTZHzQE4",
         "x8tOjEto9cE",
         "RZnvDJI2jE0",
         "anQCS8K6Vw8",
@@ -1061,7 +1065,8 @@
         "W_kLhfk4ZAU",
         "ZWfUfD5pLZQ",
         "Luw_IUcCO6Y",
-        "gOEIAeK27W4"
+        "gOEIAeK27W4",
+        "DFw8secJAck"
     ],
     "@VeganPixieWarrior": [
         "ihjrXpP3XSI",
