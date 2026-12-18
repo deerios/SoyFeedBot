@@ -44,7 +44,6 @@
         "@VeganPixieWarrior": "UUGdbC_YzWvNBu1feUNysijQ"
     },
     "@DannyIshay": [
-        "bmLPe1fFqbA",
         "f6RWNLNWx28",
         "6YmLUbZgu_k",
         "cTxXgb5WJRw",
@@ -63,10 +62,10 @@
         "IrCfe64dnPw",
         "YgAWdmlA8Qc",
         "kmivFX2FKC0",
-        "uMZfaTD5QVE"
+        "uMZfaTD5QVE",
+        "m1YKffcOw3I"
     ],
     "@VirtuePostMortem": [
-        "cD2YzcvJB94",
         "kV3mrf6vqEY",
         "5oTmmZtTsik",
         "PKIB--9oLD0",
@@ -85,7 +84,8 @@
         "hh7g6lpXqoQ",
         "vlSfxRsvZK8",
         "0tAuygaKsoQ",
-        "JvVt86ffArI"
+        "JvVt86ffArI",
+        "OZhV57XvVl0"
     ],
     "@iloveveganpvssy": [
         "Hbb8XInv-Vc",
@@ -278,7 +278,6 @@
         "nmOB-DIFdYs"
     ],
     "@vegangaze": [
-        "M17h6wVV2I8",
         "WETJvjqQ-mc",
         "JbglTptxCAQ",
         "20aB4bC_drk",
@@ -297,7 +296,8 @@
         "h9pKGIjukUg",
         "4k-DeSWVj8g",
         "v7pDfUhfyCE",
-        "jK6oVZqeJB0"
+        "jK6oVZqeJB0",
+        "AZmDlS-llXI"
     ],
     "@AxelBertilDahlstr\u00f6m": [
         "Lrb0Yy4iZ0I",
@@ -989,7 +989,20 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "OZhV57XvVl0": {
+            "message": "Hey <@&1399648272125267978> **Virtue PostMortem** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=OZhV57XvVl0",
+            "sent_at": 1797606119.9240842
+        },
+        "AZmDlS-llXI": {
+            "message": "Hey <@&1399648272125267978> **Vegan Gaze** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=AZmDlS-llXI",
+            "sent_at": 1797606120.840279
+        },
+        "m1YKffcOw3I": {
+            "message": "Hey <@&1399648272125267978> **Danny Ishay** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=m1YKffcOw3I",
+            "sent_at": 1797606121.1831856
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
