@@ -300,7 +300,6 @@
         "awO2i_18Pk0"
     ],
     "@AxelBertilDahlstr\u00f6m": [
-        "Lrb0Yy4iZ0I",
         "F6BQtWcgpYo",
         "u-50GiY-aV8",
         "T0J0g8kMGcU",
@@ -319,7 +318,8 @@
         "VteNqXlolt8",
         "8RPHUR5-Vo4",
         "jk0Cy4LxNKE",
-        "Ml37TBBsdm4"
+        "Ml37TBBsdm4",
+        "CkDjx85ewho"
     ],
     "@VeganHeretic": [
         "VFLi0EQ9j64",
@@ -366,7 +366,6 @@
         "4mISChWq1FA"
     ],
     "@loebjeremy": [
-        "QfEYunrbo_s",
         "dj31ZYYVF7Q",
         "a5e-Kw1PV2w",
         "yjf4yqIULa4",
@@ -385,7 +384,8 @@
         "cZcunjYj3ys",
         "hryqyCBVmfU",
         "DhYP1JBGOG0",
-        "F7SDCmhfq1M"
+        "F7SDCmhfq1M",
+        "hhv9HBGxuX0"
     ],
     "@JasonGutt": [
         "Ze4suB6b-Rk",
@@ -965,7 +965,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797714091.637306,
+    "_last_shorts_check": 1797715909.1495097,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "CkDjx85ewho": {
+            "message": "Hey <@&1399648272125267978> **Axel Bertil Dahlstr\u00f6m \u24e5** is going to be live soon!\nhttps://www.youtube.com/watch?v=CkDjx85ewho",
+            "sent_at": 1797715904.9409351
+        },
+        "hhv9HBGxuX0": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** is going to be live soon!\nhttps://www.youtube.com/watch?v=hhv9HBGxuX0",
+            "sent_at": 1797715906.176882
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
