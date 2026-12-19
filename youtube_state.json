@@ -110,7 +110,6 @@
         "39WCaJOUtD4"
     ],
     "@jadeforjustice": [
-        "4H3q57L995g",
         "1IYXXaYUCF8",
         "Lz9bOA4CnBE",
         "0mDD8qo-iYw",
@@ -129,7 +128,8 @@
         "N-9jmOuV0RQ",
         "UsNL1NcieyY",
         "0o1c5Oh5q9E",
-        "FjyJCCt5PHM"
+        "FjyJCCt5PHM",
+        "ODQqWq8GsUY"
     ],
     "@chrisbryantphd": [
         "meIDS9t9UoE",
@@ -216,7 +216,6 @@
         "yCoujY9xcy0"
     ],
     "@VeganStonerLady": [
-        "__id-aHLzo0",
         "Oe4U04jLIAA",
         "nzoxKh5n8U0",
         "xg1sVI342Tw",
@@ -235,7 +234,8 @@
         "1vxCsU1Q3NU",
         "djNYA1aWIUA",
         "frBXs2iDDLs",
-        "4ESiCCSvEIE"
+        "4ESiCCSvEIE",
+        "R-npXz2LWiQ"
     ],
     "@jemlettuce": [
         "oCSGUjrXzK8",
@@ -965,7 +965,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797685290.5726786,
+    "_last_shorts_check": 1797687094.3054366,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "ODQqWq8GsUY": {
+            "message": "Hey <@&1399648272125267978> **JadeForJustice** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=ODQqWq8GsUY",
+            "sent_at": 1797687088.9888937
+        },
+        "R-npXz2LWiQ": {
+            "message": "Hey <@&1399648272125267978> **Vegan Stoner Lady** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=R-npXz2LWiQ",
+            "sent_at": 1797687090.4483852
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
