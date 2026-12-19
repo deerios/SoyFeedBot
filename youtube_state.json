@@ -216,7 +216,6 @@
         "yCoujY9xcy0"
     ],
     "@VeganStonerLady": [
-        "3rkPKsXH45w",
         "__id-aHLzo0",
         "Oe4U04jLIAA",
         "nzoxKh5n8U0",
@@ -235,7 +234,8 @@
         "VZqpeS7ZQfI",
         "1vxCsU1Q3NU",
         "djNYA1aWIUA",
-        "frBXs2iDDLs"
+        "frBXs2iDDLs",
+        "4ESiCCSvEIE"
     ],
     "@jemlettuce": [
         "oCSGUjrXzK8",
@@ -417,7 +417,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "DNqN1esdP6Q",
         "H_wTur3Ygvw",
         "thuf3VA-2Fc",
         "RKyvszbDZBw",
@@ -436,7 +435,8 @@
         "84ntCWjT3WU",
         "quS0w_81RbI",
         "Fq5Fx1_TEcY",
-        "Y2AXyX630MU"
+        "Y2AXyX630MU",
+        "YKkY0SRuKfE"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -965,7 +965,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797665489.934799,
+    "_last_shorts_check": 1797667295.8823357,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "4ESiCCSvEIE": {
+            "message": "Hey <@&1399648272125267978> **Vegan Stoner Lady** is going to be live soon!\nhttps://www.youtube.com/watch?v=4ESiCCSvEIE",
+            "sent_at": 1797667292.0384002
+        },
+        "YKkY0SRuKfE": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=YKkY0SRuKfE",
+            "sent_at": 1797667292.8554873
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
