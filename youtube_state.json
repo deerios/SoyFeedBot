@@ -989,7 +989,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "MG7MY9uKZGs": {
+            "message": "Hey <@&1399648272125267978> **Vegan Pixie Warrior** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=MG7MY9uKZGs",
+            "sent_at": 1797696688.0345442
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -1072,6 +1077,7 @@
         "z6JxV6zNYh4",
         "dvqb4ORixJY",
         "onIIkgo2hx8",
-        "2CiGT9BZhmA"
+        "2CiGT9BZhmA",
+        "MG7MY9uKZGs"
     ]
 }
