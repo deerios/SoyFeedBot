@@ -417,7 +417,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "H_wTur3Ygvw",
         "thuf3VA-2Fc",
         "RKyvszbDZBw",
         "CO1M-mpsxMs",
@@ -436,7 +435,8 @@
         "quS0w_81RbI",
         "Fq5Fx1_TEcY",
         "Y2AXyX630MU",
-        "YKkY0SRuKfE"
+        "YKkY0SRuKfE",
+        "5DFkHPNGQRk"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -965,7 +965,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797687094.3054366,
+    "_last_shorts_check": 1797689001.54084,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "5DFkHPNGQRk": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=5DFkHPNGQRk",
+            "sent_at": 1797688994.4913466
+        },
+        "2CiGT9BZhmA": {
+            "message": "Hey <@&1399648272125267978> **Vegan Pixie Warrior** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=2CiGT9BZhmA",
+            "sent_at": 1797688998.4817533
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -1071,6 +1080,7 @@
         "NJMs5yktr_k",
         "z6JxV6zNYh4",
         "dvqb4ORixJY",
-        "onIIkgo2hx8"
+        "onIIkgo2hx8",
+        "2CiGT9BZhmA"
     ]
 }
