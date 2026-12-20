@@ -580,7 +580,6 @@
         "lCxrHrE6wFM"
     ],
     "@ChaseAvior": [
-        "qXlIesbCLKI",
         "XrkfzgayLQI",
         "WO-4tS_NU4w",
         "BhIp_-VrDEw",
@@ -599,7 +598,8 @@
         "rRjVZP3iNGo",
         "KqrlboXYCmM",
         "SlBKLNfTfT4",
-        "23mWtfiSmOk"
+        "23mWtfiSmOk",
+        "j74RXW5sCCM"
     ],
     "@VeganTableTalks": [
         "6ih2T8N73JY",
@@ -989,7 +989,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "j74RXW5sCCM": {
+            "message": "Hey <@&1399648272125267978> **Chase Avior** is going to be live soon!\nhttps://www.youtube.com/watch?v=j74RXW5sCCM",
+            "sent_at": 1797806486.2131798
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
