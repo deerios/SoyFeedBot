@@ -366,7 +366,6 @@
         "VVgEqGtZ1Qs"
     ],
     "@loebjeremy": [
-        "a5e-Kw1PV2w",
         "yjf4yqIULa4",
         "xwYrgDJSC8c",
         "SDhZs-sV8Wo",
@@ -385,7 +384,8 @@
         "DhYP1JBGOG0",
         "F7SDCmhfq1M",
         "hhv9HBGxuX0",
-        "EeTsuAI7qMM"
+        "EeTsuAI7qMM",
+        "vt94RCS04lE"
     ],
     "@JasonGutt": [
         "Ze4suB6b-Rk",
@@ -417,7 +417,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "N5ZCtX1opSA",
         "nxNQkGyPQJc",
         "m49VnrDmnHU",
         "I0E6K-7kNeg",
@@ -436,7 +435,8 @@
         "B4awVbmpQGc",
         "BVDY-0r-rrk",
         "fiiKkRkztjs",
-        "Khy8oBkhvsA"
+        "Khy8oBkhvsA",
+        "sGbXpUaXtAk"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -965,7 +965,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797817285.7478936,
+    "_last_shorts_check": 1797819093.9209611,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "vt94RCS04lE": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** started a livestream now!\nhttps://www.youtube.com/watch?v=vt94RCS04lE",
+            "sent_at": 1797819090.1828034
+        },
+        "sGbXpUaXtAk": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=sGbXpUaXtAk",
+            "sent_at": 1797819091.0346928
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
