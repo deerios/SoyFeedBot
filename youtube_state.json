@@ -44,7 +44,6 @@
         "@VeganPixieWarrior": "UUGdbC_YzWvNBu1feUNysijQ"
     },
     "@DannyIshay": [
-        "bIEOniV8chw",
         "Ct4dVduXkEk",
         "qWntlfS8t2U",
         "XNSuYalpwcE",
@@ -63,7 +62,8 @@
         "WwUEartVEaw",
         "CvkAvvRXjyQ",
         "kYYmub_MIxA",
-        "sf6L6teFbsk"
+        "sf6L6teFbsk",
+        "A3B12uUHRaA"
     ],
     "@VirtuePostMortem": [
         "yEXWgnfYIb0",
@@ -132,7 +132,6 @@
         "S1W4vj4q64g"
     ],
     "@chrisbryantphd": [
-        "ICDb9Ju4hC8",
         "aXnPQ_RAkXs",
         "CbVYKKAXx_Q",
         "pJQO2An7gxM",
@@ -151,7 +150,8 @@
         "KGvamNQR0GY",
         "RSEnaBgpDFA",
         "kBS6eGTVfk4",
-        "xmnP_J9DNcY"
+        "xmnP_J9DNcY",
+        "BhOotVnJwUs"
     ],
     "@plantgeezer": [
         "mcLRgOhAvYk",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "BhOotVnJwUs": {
+            "message": "Hey <@&1399648272125267978> **Chris Bryant, PhD.** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=BhOotVnJwUs",
+            "sent_at": 1797962496.8621602
+        },
+        "A3B12uUHRaA": {
+            "message": "Hey <@&1399648272125267978> **Danny Ishay** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=A3B12uUHRaA",
+            "sent_at": 1797962498.9198403
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
