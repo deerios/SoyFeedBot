@@ -110,7 +110,6 @@
         "39WCaJOUtD4"
     ],
     "@jadeforjustice": [
-        "u5BrQJ85ey0",
         "6jF0jRiqTvw",
         "A3JFNQxFmaQ",
         "N_w5wJIIn6o",
@@ -129,7 +128,8 @@
         "ODQqWq8GsUY",
         "C1se22MP3d8",
         "kK0RFuswAF8",
-        "WbkPE8Kd5FY"
+        "WbkPE8Kd5FY",
+        "CP3d2rhovgk"
     ],
     "@chrisbryantphd": [
         "pop091C1d0c",
@@ -417,7 +417,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "rCoCBwR_9ok",
         "vScgU_xnLtk",
         "HBk9-5oYh2A",
         "Gl29coDRa50",
@@ -436,7 +435,8 @@
         "pv3JWxlcv1E",
         "z3RiVF1B3Wg",
         "WGDoNfnZcj8",
-        "B8xV759mmoQ"
+        "B8xV759mmoQ",
+        "vg7KvW7wEgA"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "CP3d2rhovgk": {
+            "message": "Hey <@&1399648272125267978> **JadeForJustice** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=CP3d2rhovgk",
+            "sent_at": 1797926495.386598
+        },
+        "vg7KvW7wEgA": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=vg7KvW7wEgA",
+            "sent_at": 1797926496.769193
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
