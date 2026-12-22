@@ -300,7 +300,6 @@
         "YNcv2KQW9Ag"
     ],
     "@AxelBertilDahlstr\u00f6m": [
-        "F6BQtWcgpYo",
         "u-50GiY-aV8",
         "T0J0g8kMGcU",
         "PFsUAFJWXVU",
@@ -319,7 +318,8 @@
         "8RPHUR5-Vo4",
         "jk0Cy4LxNKE",
         "Ml37TBBsdm4",
-        "CkDjx85ewho"
+        "CkDjx85ewho",
+        "F0qLcDnVTkM"
     ],
     "@VeganHeretic": [
         "VFLi0EQ9j64",
@@ -989,7 +989,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "F0qLcDnVTkM": {
+            "message": "Hey <@&1399648272125267978> **Axel Bertil Dahlstr\u00f6m \u24e5** is going to be live soon!\nhttps://www.youtube.com/watch?v=F0qLcDnVTkM",
+            "sent_at": 1797898883.725425
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
