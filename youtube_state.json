@@ -417,7 +417,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "vScgU_xnLtk",
         "HBk9-5oYh2A",
         "Gl29coDRa50",
         "84ntCWjT3WU",
@@ -436,7 +435,8 @@
         "z3RiVF1B3Wg",
         "WGDoNfnZcj8",
         "B8xV759mmoQ",
-        "vg7KvW7wEgA"
+        "vg7KvW7wEgA",
+        "qWI5aTA54oc"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -631,7 +631,6 @@
         "Z_qrlsmX3AM"
     ],
     "@The40yearoldVegan": [
-        "N--vhv4w7Ao",
         "VKrVnLjrGmw",
         "D5GV2ctRkqY",
         "tQeazbRumtY",
@@ -650,7 +649,8 @@
         "yxuKSTfSL5w",
         "TZzN2A7ciqc",
         "bZ38jUPwyR4",
-        "dZ29biLMtKY"
+        "dZ29biLMtKY",
+        "V6UxBdy-n_0"
     ],
     "@SoyDaddy1": [
         "dqrDjKbhs7Q",
@@ -990,9 +990,13 @@
         "9WmN390yoKw"
     ],
     "_pending_verification": {
-        "S1W4vj4q64g": {
-            "message": "Hey <@&1399648272125267978> **JadeForJustice** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=S1W4vj4q64g",
-            "sent_at": 1797948110.478661
+        "qWI5aTA54oc": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=qWI5aTA54oc",
+            "sent_at": 1797948689.0095475
+        },
+        "V6UxBdy-n_0": {
+            "message": "Hey <@&1399648272125267978> **The 40 year old Vegan** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=V6UxBdy-n_0",
+            "sent_at": 1797948689.6544087
         }
     },
     "@raventwtw": [
