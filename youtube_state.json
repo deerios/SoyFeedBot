@@ -989,7 +989,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "AM_O7km7GgI": {
+            "message": "Hey <@&1399648272125267978> **Alex Activism** is going to be live soon!\nhttps://www.youtube.com/watch?v=AM_O7km7GgI",
+            "sent_at": 1797931291.5704627
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -1042,7 +1047,6 @@
         "ugDirAaSJGo"
     ],
     "@alex.activism": [
-        "x8tOjEto9cE",
         "RZnvDJI2jE0",
         "anQCS8K6Vw8",
         "2H3rrt0VAPE",
@@ -1061,7 +1065,8 @@
         "ZWfUfD5pLZQ",
         "Luw_IUcCO6Y",
         "gOEIAeK27W4",
-        "DFw8secJAck"
+        "DFw8secJAck",
+        "AM_O7km7GgI"
     ],
     "@VeganPixieWarrior": [
         "ihjrXpP3XSI",
