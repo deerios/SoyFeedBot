@@ -176,7 +176,6 @@
         "6raNwKuDs4s"
     ],
     "@ThatChipGuy": [
-        "NmHwPiwIO0g",
         "dXdatpSg0SA",
         "4oeJnb8jjuE",
         "X0lhUbJ-YFI",
@@ -195,7 +194,8 @@
         "x8_WNe0p6OA",
         "Ng8SabTG_n0",
         "cPuV5rwi5ns",
-        "iNtJaWawgyo"
+        "iNtJaWawgyo",
+        "4XoB4vnaulE"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -965,7 +965,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797934887.8175755,
+    "_last_shorts_check": 1797937392.5224953,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "4XoB4vnaulE": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** is going to be live soon!\nhttps://www.youtube.com/watch?v=4XoB4vnaulE",
+            "sent_at": 1797937387.461606
+        },
+        "vipcFtbc-iw": {
+            "message": "Hey <@&1399648272125267978> **Alex Activism** started a livestream now!\nhttps://www.youtube.com/watch?v=vipcFtbc-iw",
+            "sent_at": 1797937389.5154326
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -1042,7 +1051,6 @@
         "ugDirAaSJGo"
     ],
     "@alex.activism": [
-        "anQCS8K6Vw8",
         "2H3rrt0VAPE",
         "rz88iC8aw6o",
         "DUq_LjY33ZI",
@@ -1061,7 +1069,8 @@
         "gOEIAeK27W4",
         "DFw8secJAck",
         "AM_O7km7GgI",
-        "E9wyHTraJ7M"
+        "E9wyHTraJ7M",
+        "vipcFtbc-iw"
     ],
     "@VeganPixieWarrior": [
         "ihjrXpP3XSI",
