@@ -132,7 +132,6 @@
         "CP3d2rhovgk"
     ],
     "@chrisbryantphd": [
-        "pop091C1d0c",
         "ICDb9Ju4hC8",
         "aXnPQ_RAkXs",
         "CbVYKKAXx_Q",
@@ -151,7 +150,8 @@
         "uMJtjZBwi-s",
         "KGvamNQR0GY",
         "RSEnaBgpDFA",
-        "kBS6eGTVfk4"
+        "kBS6eGTVfk4",
+        "xmnP_J9DNcY"
     ],
     "@plantgeezer": [
         "mcLRgOhAvYk",
@@ -965,7 +965,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797943292.5216103,
+    "_last_shorts_check": 1797945686.9842885,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -989,7 +989,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "xmnP_J9DNcY": {
+            "message": "Hey <@&1399648272125267978> **Chris Bryant, PhD.** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=xmnP_J9DNcY",
+            "sent_at": 1797945683.9223542
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
