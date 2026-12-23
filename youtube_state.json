@@ -132,7 +132,6 @@
         "S1W4vj4q64g"
     ],
     "@chrisbryantphd": [
-        "aXnPQ_RAkXs",
         "CbVYKKAXx_Q",
         "pJQO2An7gxM",
         "lnFygcaeip4",
@@ -151,7 +150,8 @@
         "RSEnaBgpDFA",
         "kBS6eGTVfk4",
         "xmnP_J9DNcY",
-        "BhOotVnJwUs"
+        "BhOotVnJwUs",
+        "HoZnZV0ydj8"
     ],
     "@plantgeezer": [
         "GIJCAAdmGkE",
@@ -417,7 +417,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "84ntCWjT3WU",
         "quS0w_81RbI",
         "Fq5Fx1_TEcY",
         "Y2AXyX630MU",
@@ -436,7 +435,8 @@
         "vg7KvW7wEgA",
         "qWI5aTA54oc",
         "dhivXgYU4DA",
-        "wJBKc3Cio2k"
+        "wJBKc3Cio2k",
+        "xa1BQGYVldg"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "HoZnZV0ydj8": {
+            "message": "Hey <@&1399648272125267978> **Chris Bryant, PhD.** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=HoZnZV0ydj8",
+            "sent_at": 1798012889.2989035
+        },
+        "xa1BQGYVldg": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=xa1BQGYVldg",
+            "sent_at": 1798012890.669451
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
