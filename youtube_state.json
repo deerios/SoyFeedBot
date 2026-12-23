@@ -176,7 +176,6 @@
         "kTn8oy-iNJg"
     ],
     "@ThatChipGuy": [
-        "X0lhUbJ-YFI",
         "d6j3E5Bt1IQ",
         "Wnbyulp31n8",
         "Vx3jUzRuQdg",
@@ -195,7 +194,8 @@
         "iNtJaWawgyo",
         "4XoB4vnaulE",
         "8GAssT3K3WE",
-        "UkvF6mCUF3U"
+        "UkvF6mCUF3U",
+        "2inCmkVuqGM"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -238,7 +238,6 @@
         "3eKefF6WgfY"
     ],
     "@jemlettuce": [
-        "caZ5CyuPwMM",
         "tXU6f72DP8o",
         "FD6vsqKOxPk",
         "cm9Z3fwe4mI",
@@ -257,7 +256,8 @@
         "kODZWd_3Op4",
         "EPRuaSvs-Aw",
         "icBc48-GnpU",
-        "9nkn6OM2zIg"
+        "9nkn6OM2zIg",
+        "nxUfq12ALwc"
     ],
     "@forindividuals": [
         "lg8W2SpQpbA",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "2inCmkVuqGM": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=2inCmkVuqGM",
+            "sent_at": 1798045312.6725168
+        },
+        "nxUfq12ALwc": {
+            "message": "Hey <@&1399648272125267978> **Jem Lettuce** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=nxUfq12ALwc",
+            "sent_at": 1798045313.6398792
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
