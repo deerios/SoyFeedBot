@@ -110,7 +110,6 @@
         "39WCaJOUtD4"
     ],
     "@jadeforjustice": [
-        "N_w5wJIIn6o",
         "RF18BgbMdsw",
         "1igOl83SDRw",
         "lO3cOENgpSQ",
@@ -129,7 +128,8 @@
         "WbkPE8Kd5FY",
         "CP3d2rhovgk",
         "S1W4vj4q64g",
-        "j27jk5Xyflc"
+        "j27jk5Xyflc",
+        "TCkps6d0nmg"
     ],
     "@chrisbryantphd": [
         "pJQO2An7gxM",
@@ -366,7 +366,6 @@
         "SkMnqEurhJg"
     ],
     "@loebjeremy": [
-        "SDhZs-sV8Wo",
         "08X0cli1oLM",
         "N2tuZqVsTjA",
         "Pu-A9lfD5ZU",
@@ -385,7 +384,8 @@
         "EeTsuAI7qMM",
         "vt94RCS04lE",
         "w5ThJom2g8E",
-        "jRUALV6h9l4"
+        "jRUALV6h9l4",
+        "Kyg3XZt4G_Q"
     ],
     "@JasonGutt": [
         "Ze4suB6b-Rk",
@@ -989,7 +989,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "TCkps6d0nmg": {
+            "message": "Hey <@&1399648272125267978> **JadeForJustice** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=TCkps6d0nmg",
+            "sent_at": 1798051884.915554
+        },
+        "Kyg3XZt4G_Q": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=Kyg3XZt4G_Q",
+            "sent_at": 1798051886.7808154
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
