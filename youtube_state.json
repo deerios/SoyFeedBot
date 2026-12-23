@@ -238,7 +238,6 @@
         "4iSLqSfRvFo"
     ],
     "@jemlettuce": [
-        "c2fuDW6t_bE",
         "caZ5CyuPwMM",
         "tXU6f72DP8o",
         "FD6vsqKOxPk",
@@ -257,7 +256,8 @@
         "QKu_bvOjeTI",
         "kODZWd_3Op4",
         "EPRuaSvs-Aw",
-        "icBc48-GnpU"
+        "icBc48-GnpU",
+        "9nkn6OM2zIg"
     ],
     "@forindividuals": [
         "lg8W2SpQpbA",
@@ -965,7 +965,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1797988890.225667,
+    "_last_shorts_check": 1797991295.049411,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -989,7 +989,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "9nkn6OM2zIg": {
+            "message": "Hey <@&1399648272125267978> **Jem Lettuce** started a livestream now!\nhttps://www.youtube.com/watch?v=9nkn6OM2zIg",
+            "sent_at": 1797991291.85272
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
