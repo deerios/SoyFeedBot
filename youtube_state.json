@@ -966,7 +966,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1798107085.146363,
+    "_last_shorts_check": 1798108888.637329,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -990,7 +990,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "3seb0HmV_aE": {
+            "message": "Hey <@&1399648272125267978> **Alex Activism** started a livestream now!\nhttps://www.youtube.com/watch?v=3seb0HmV_aE",
+            "sent_at": 1798108885.6274843
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -1046,7 +1051,6 @@
         "ugDirAaSJGo"
     ],
     "@alex.activism": [
-        "rz88iC8aw6o",
         "DUq_LjY33ZI",
         "wgP6u9i5IJ4",
         "UinmvtqnBCw",
@@ -1065,7 +1069,8 @@
         "AM_O7km7GgI",
         "E9wyHTraJ7M",
         "vipcFtbc-iw",
-        "gaB4OG0xjzQ"
+        "gaB4OG0xjzQ",
+        "3seb0HmV_aE"
     ],
     "@VeganPixieWarrior": [
         "ihjrXpP3XSI",
