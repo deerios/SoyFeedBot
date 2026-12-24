@@ -176,7 +176,6 @@
         "kTn8oy-iNJg"
     ],
     "@ThatChipGuy": [
-        "Vx3jUzRuQdg",
         "4BcTJYc7374",
         "nYNx5Sld9P4",
         "joCC1B7mWX4",
@@ -195,7 +194,8 @@
         "UkvF6mCUF3U",
         "2inCmkVuqGM",
         "-bhvthERfYQ",
-        "uGHVA62uhOQ"
+        "uGHVA62uhOQ",
+        "X94kRg4MuNE"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -991,7 +991,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "X94kRg4MuNE": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=X94kRg4MuNE",
+            "sent_at": 1798133485.76579
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
