@@ -632,7 +632,6 @@
         "Z_qrlsmX3AM"
     ],
     "@The40yearoldVegan": [
-        "tQeazbRumtY",
         "Ad9S0fEV_YE",
         "90aIcoR54S4",
         "VSu-kdS46MQ",
@@ -651,7 +650,8 @@
         "dZ29biLMtKY",
         "V6UxBdy-n_0",
         "n3LKp6GEJG0",
-        "XYwg_uxez2M"
+        "XYwg_uxez2M",
+        "2xGz6AYlPoo"
     ],
     "@SoyDaddy1": [
         "dqrDjKbhs7Q",
@@ -992,7 +992,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "2xGz6AYlPoo": {
+            "message": "Hey <@&1399648272125267978> **The 40 year old Vegan** started a livestream now!\nhttps://www.youtube.com/watch?v=2xGz6AYlPoo",
+            "sent_at": 1798213888.166449
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
