@@ -418,7 +418,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "Khy8oBkhvsA",
         "sGbXpUaXtAk",
         "pv3JWxlcv1E",
         "z3RiVF1B3Wg",
@@ -437,7 +436,8 @@
         "hc-BqLJWw_Q",
         "Hn2RFSKxY3E",
         "nBl9S43_y3k",
-        "QxLlnkoZll8"
+        "QxLlnkoZll8",
+        "LpW_6tbGnos"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -632,7 +632,6 @@
         "Z_qrlsmX3AM"
     ],
     "@The40yearoldVegan": [
-        "VKrVnLjrGmw",
         "D5GV2ctRkqY",
         "tQeazbRumtY",
         "Ad9S0fEV_YE",
@@ -651,7 +650,8 @@
         "TZzN2A7ciqc",
         "bZ38jUPwyR4",
         "dZ29biLMtKY",
-        "V6UxBdy-n_0"
+        "V6UxBdy-n_0",
+        "n3LKp6GEJG0"
     ],
     "@SoyDaddy1": [
         "dqrDjKbhs7Q",
@@ -992,7 +992,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "LpW_6tbGnos": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=LpW_6tbGnos",
+            "sent_at": 1798207293.078028
+        },
+        "n3LKp6GEJG0": {
+            "message": "Hey <@&1399648272125267978> **The 40 year old Vegan** is going to be live soon!\nhttps://www.youtube.com/watch?v=n3LKp6GEJG0",
+            "sent_at": 1798207294.0650318
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
