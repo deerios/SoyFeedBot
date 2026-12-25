@@ -278,7 +278,6 @@
         "nmOB-DIFdYs"
     ],
     "@vegangaze": [
-        "H3V4Yi7tDiI",
         "gv-8ix6W8YA",
         "bWvig8c6agQ",
         "XpZSJtaWn-I",
@@ -297,7 +296,8 @@
         "YNcv2KQW9Ag",
         "Wi2ruJeQuao",
         "lBzCUHgsM2M",
-        "qUt4J4Xx8D4"
+        "qUt4J4Xx8D4",
+        "c_WAeijFIHc"
     ],
     "@AxelBertilDahlstr\u00f6m": [
         "u-50GiY-aV8",
@@ -967,7 +967,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1798201299.2812629,
+    "_last_shorts_check": 1798203697.8058782,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -992,7 +992,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "c_WAeijFIHc": {
+            "message": "Hey <@&1399648272125267978> **Vegan Gaze** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=c_WAeijFIHc",
+            "sent_at": 1798203694.4407718
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
