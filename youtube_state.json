@@ -632,7 +632,6 @@
         "Z_qrlsmX3AM"
     ],
     "@The40yearoldVegan": [
-        "Ad9S0fEV_YE",
         "90aIcoR54S4",
         "VSu-kdS46MQ",
         "V8ZswcU9jTw",
@@ -651,7 +650,8 @@
         "V6UxBdy-n_0",
         "n3LKp6GEJG0",
         "XYwg_uxez2M",
-        "2xGz6AYlPoo"
+        "2xGz6AYlPoo",
+        "BlFqp4JTYcM"
     ],
     "@SoyDaddy1": [
         "dqrDjKbhs7Q",
@@ -967,7 +967,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1798302707.965769,
+    "_last_shorts_check": 1798305088.6377,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -992,7 +992,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "BlFqp4JTYcM": {
+            "message": "Hey <@&1399648272125267978> **The 40 year old Vegan** is going to be live soon!\nhttps://www.youtube.com/watch?v=BlFqp4JTYcM",
+            "sent_at": 1798305085.5631623
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
