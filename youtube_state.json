@@ -366,7 +366,6 @@
         "SkMnqEurhJg"
     ],
     "@loebjeremy": [
-        "08X0cli1oLM",
         "N2tuZqVsTjA",
         "Pu-A9lfD5ZU",
         "7szaeV4iht4",
@@ -385,7 +384,8 @@
         "vt94RCS04lE",
         "w5ThJom2g8E",
         "jRUALV6h9l4",
-        "Kyg3XZt4G_Q"
+        "Kyg3XZt4G_Q",
+        "NJg41xHwrWk"
     ],
     "@JasonGutt": [
         "Ze4suB6b-Rk",
@@ -967,7 +967,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1798327892.5088823,
+    "_last_shorts_check": 1798329693.5703714,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -992,7 +992,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "NJg41xHwrWk": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=NJg41xHwrWk",
+            "sent_at": 1798329690.632085
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
