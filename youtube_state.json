@@ -110,7 +110,6 @@
         "39WCaJOUtD4"
     ],
     "@jadeforjustice": [
-        "GSptCqnPq3M",
         "5cg8rLBunT4",
         "nAE-bc7dAlc",
         "FPVN_4sA6FM",
@@ -129,7 +128,8 @@
         "npoGBnsfG9o",
         "9xrAdffldMQ",
         "n1Wto85dWzQ",
-        "2Gn5F2VMW70"
+        "2Gn5F2VMW70",
+        "HESTwC_QyZk"
     ],
     "@chrisbryantphd": [
         "lnFygcaeip4",
@@ -967,7 +967,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1798353684.7474225,
+    "_last_shorts_check": 1798356089.0730243,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -992,7 +992,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "HESTwC_QyZk": {
+            "message": "Hey <@&1399648272125267978> **JadeForJustice** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=HESTwC_QyZk",
+            "sent_at": 1798356085.9294505
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
