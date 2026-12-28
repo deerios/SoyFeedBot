@@ -238,8 +238,6 @@
         "GUE_cGlt41c"
     ],
     "@jemlettuce": [
-        "tXU6f72DP8o",
-        "FD6vsqKOxPk",
         "cm9Z3fwe4mI",
         "qWo_3sZtyGA",
         "msoTdNb3owQ",
@@ -257,7 +255,9 @@
         "EPRuaSvs-Aw",
         "icBc48-GnpU",
         "9nkn6OM2zIg",
-        "nxUfq12ALwc"
+        "nxUfq12ALwc",
+        "Tj28PhkkUC8",
+        "Rk8buY6HU1s"
     ],
     "@forindividuals": [
         "lg8W2SpQpbA",
@@ -995,9 +995,13 @@
         "9WmN390yoKw"
     ],
     "_pending_verification": {
-        "yJ6IGBL862A": {
-            "message": "Hey <@&1399648272125267978> **Dr. Matthew Nagra, ND** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=yJ6IGBL862A",
-            "sent_at": 1798477888.0680642
+        "Tj28PhkkUC8": {
+            "message": "Hey <@&1399648272125267978> **Jem Lettuce** is going to be live soon!\nhttps://www.youtube.com/watch?v=Tj28PhkkUC8",
+            "sent_at": 1798478486.2098799
+        },
+        "Rk8buY6HU1s": {
+            "message": "Hey <@&1399648272125267978> **Jem Lettuce** is going to be live soon!\nhttps://www.youtube.com/watch?v=Rk8buY6HU1s",
+            "sent_at": 1798478490.0699959
         }
     },
     "@raventwtw": [
