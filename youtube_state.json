@@ -176,7 +176,6 @@
         "Pd231IK9m4g"
     ],
     "@ThatChipGuy": [
-        "joCC1B7mWX4",
         "0Ot-I1qFn7c",
         "KBz5bFBKEX0",
         "5PCdfESCaqw",
@@ -195,7 +194,8 @@
         "uGHVA62uhOQ",
         "X94kRg4MuNE",
         "MqEyxCwMpWA",
-        "82HkCmSrLzU"
+        "82HkCmSrLzU",
+        "xBM6t9yO5jg"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -403,7 +403,8 @@
         "fg_mlufazDE",
         "VWAqMl0ZJoA",
         "2mSmZqqmqnY",
-        "QWvCfy2ayN4"
+        "QWvCfy2ayN4",
+        "1xE30cdjbWU"
     ],
     "@MehtaEthics": [
         "mCrEtpQ_kYI",
@@ -993,7 +994,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "1xE30cdjbWU": {
+            "message": "Hey <@&1399648272125267978> **Jason Gutt \u24cb** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=1xE30cdjbWU",
+            "sent_at": 1798473694.8556564
+        },
+        "xBM6t9yO5jg": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=xBM6t9yO5jg",
+            "sent_at": 1798473695.4760134
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
