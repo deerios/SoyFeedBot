@@ -420,7 +420,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "utFsktp5cLE",
         "hc-BqLJWw_Q",
         "Hn2RFSKxY3E",
         "nBl9S43_y3k",
@@ -439,7 +438,8 @@
         "fPODsJXV74k",
         "mPQEaqb1C7w",
         "sywJ-oanz-w",
-        "7nsju7sOVks"
+        "7nsju7sOVks",
+        "vlcZyRTPEsg"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -969,7 +969,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1798522891.1855688,
+    "_last_shorts_check": 1798524707.8583484,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -994,7 +994,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "vlcZyRTPEsg": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** is going to be live soon!\nhttps://www.youtube.com/watch?v=vlcZyRTPEsg",
+            "sent_at": 1798524704.9345758
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
