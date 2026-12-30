@@ -322,7 +322,6 @@
         "Yz7jNP2OqkQ"
     ],
     "@VeganHeretic": [
-        "kP0euOK6Ckg",
         "DITgD3Ik3vU",
         "BRJ1baMFya8",
         "WNDUWbycCJQ",
@@ -341,7 +340,8 @@
         "XWCYhHt49so",
         "bbFP68PvZeg",
         "VYT3EbiSGrA",
-        "qmP_Gpxqdus"
+        "qmP_Gpxqdus",
+        "FKhv92BeNDI"
     ],
     "@dr.matthewnagra": [
         "Bqa6BygIQIQ",
@@ -421,7 +421,6 @@
         "NyqRtNHf5H8"
     ],
     "@TheTallestMunchkin": [
-        "b9AZ-JvJzk8",
         "2FP5VXXoDm0",
         "rbl6UukLMmg",
         "QGYn_VZ2h8o",
@@ -440,7 +439,8 @@
         "AM1Wzy4txzU",
         "7R9iGKsmAsg",
         "PZnHwnreTKI",
-        "jkadF3N0zKE"
+        "jkadF3N0zKE",
+        "ed-GRX3wDN8"
     ],
     "@earthtomanar": [
         "sPVe1qHMNfA",
@@ -995,7 +995,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "ed-GRX3wDN8": {
+            "message": "Hey <@&1399648272125267978> **The Tallest Munchkin** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=ed-GRX3wDN8",
+            "sent_at": 1798617691.5632439
+        },
+        "FKhv92BeNDI": {
+            "message": "Hey <@&1399648272125267978> **Vegan Heretic** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=FKhv92BeNDI",
+            "sent_at": 1798617693.8144124
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
