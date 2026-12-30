@@ -132,7 +132,6 @@
         "-tGyQ9Vuack"
     ],
     "@chrisbryantphd": [
-        "hYMMMnZ37mM",
         "XiUnep_yex8",
         "2sl3MI9wv3U",
         "8an2gbwRqW8",
@@ -151,7 +150,8 @@
         "iMjCj8SFzV0",
         "ZG7S-LLOxSo",
         "3RcDzUm4DtI",
-        "0Foampf_-6Q"
+        "0Foampf_-6Q",
+        "AYfEhvx950k"
     ],
     "@plantgeezer": [
         "iaBQv8rxT0M",
@@ -405,7 +405,8 @@
         "2mSmZqqmqnY",
         "QWvCfy2ayN4",
         "1xE30cdjbWU",
-        "QxRZWGC9-Ic"
+        "QxRZWGC9-Ic",
+        "bJdRvFR23NA"
     ],
     "@MehtaEthics": [
         "mCrEtpQ_kYI",
@@ -995,7 +996,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "AYfEhvx950k": {
+            "message": "Hey <@&1399648272125267978> **Chris Bryant, PhD.** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=AYfEhvx950k",
+            "sent_at": 1798653699.4250245
+        },
+        "bJdRvFR23NA": {
+            "message": "Hey <@&1399648272125267978> **Jason Gutt \u24cb** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=bJdRvFR23NA",
+            "sent_at": 1798653700.8237102
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
