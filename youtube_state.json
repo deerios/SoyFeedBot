@@ -111,7 +111,6 @@
         "5d5_cws7Yko"
     ],
     "@jadeforjustice": [
-        "FjyJCCt5PHM",
         "ODQqWq8GsUY",
         "C1se22MP3d8",
         "kK0RFuswAF8",
@@ -130,7 +129,8 @@
         "zWeKt7Jdr1s",
         "n7Gg0RchgRs",
         "01ILvhbpyOI",
-        "Xm4DMI3OE4s"
+        "Xm4DMI3OE4s",
+        "gCrYXlsSyEU"
     ],
     "@chrisbryantphd": [
         "uMJtjZBwi-s",
@@ -177,7 +177,6 @@
         "Pd231IK9m4g"
     ],
     "@ThatChipGuy": [
-        "sO-29p9wJ1A",
         "x8_WNe0p6OA",
         "Ng8SabTG_n0",
         "cPuV5rwi5ns",
@@ -196,7 +195,8 @@
         "qSNFuT6VSmw",
         "Ai6LZioZzj8",
         "29yqf3pW60g",
-        "Q4pwP540egE"
+        "Q4pwP540egE",
+        "xIRPopnbES0"
     ],
     "@jakeastonfta": [
         "3zJi7JMgiFQ",
@@ -1000,7 +1000,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "gCrYXlsSyEU": {
+            "message": "Hey <@&1399648272125267978> **JadeForJustice** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=gCrYXlsSyEU",
+            "sent_at": 1798738282.3500874
+        },
+        "xIRPopnbES0": {
+            "message": "Hey <@&1399648272125267978> **That Chip Guy** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=xIRPopnbES0",
+            "sent_at": 1798738283.612937
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
