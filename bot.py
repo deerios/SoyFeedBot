@@ -51,7 +51,8 @@ YOUTUBE_CHANNELS = [
     "@sustainablysam",
     "@redemptionrally",
     "@karmicbreath",
-    "@alex.activism"
+    "@alex.activism",
+    "@jenveganschenk"
 ]
 
 STATE_FILE = "youtube_state.json"
