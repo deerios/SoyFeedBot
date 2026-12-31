@@ -366,7 +366,6 @@
         "E8hFUJAc2t8"
     ],
     "@loebjeremy": [
-        "5ucbsAthVSY",
         "2V2eitnHoeE",
         "NvlBqdRGS5Q",
         "sP2m-uXQHRM",
@@ -385,7 +384,8 @@
         "T6BiJ4r6E2I",
         "JodTWpKPKKA",
         "mMojjbVBwhM",
-        "NbsckKNSOG8"
+        "NbsckKNSOG8",
+        "n9DxGXOOh3Q"
     ],
     "@JasonGutt": [
         "Ze4suB6b-Rk",
@@ -788,7 +788,8 @@
             "9IdJXryZN5E",
             "X8P-n5cs6-A",
             "ehIAqInCtZ0",
-            "HUM1IqdtXYY"
+            "HUM1IqdtXYY",
+            "5ucbsAthVSY"
         ],
         "@dr.matthewnagra": [
             "vzWsULCNuXI",
@@ -971,7 +972,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1798692103.5876892,
+    "_last_shorts_check": 1798694489.5474122,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -996,7 +997,16 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "n9DxGXOOh3Q": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** started a livestream now!\nhttps://www.youtube.com/watch?v=n9DxGXOOh3Q",
+            "sent_at": 1798694484.212263
+        },
+        "5ucbsAthVSY": {
+            "message": "Hey <@&1399648272125267978> **Jeremy Loeb** uploaded a new YouTube Short!\nhttps://www.youtube.com/watch?v=5ucbsAthVSY",
+            "sent_at": 1798694487.543854
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
