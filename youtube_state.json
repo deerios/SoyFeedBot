@@ -239,7 +239,6 @@
         "mSsIT8_NaUg"
     ],
     "@jemlettuce": [
-        "cm9Z3fwe4mI",
         "qWo_3sZtyGA",
         "msoTdNb3owQ",
         "FlUaGrQb3Rc",
@@ -258,7 +257,8 @@
         "9nkn6OM2zIg",
         "nxUfq12ALwc",
         "Tj28PhkkUC8",
-        "Rk8buY6HU1s"
+        "Rk8buY6HU1s",
+        "HUWOrNttgyQ"
     ],
     "@forindividuals": [
         "lg8W2SpQpbA",
@@ -1000,7 +1000,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "HUWOrNttgyQ": {
+            "message": "Hey <@&1399648272125267978> **Jem Lettuce** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=HUWOrNttgyQ",
+            "sent_at": 1798822884.4577913
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
