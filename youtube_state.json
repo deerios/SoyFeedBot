@@ -133,7 +133,6 @@
         "W-0ASboCV4I"
     ],
     "@chrisbryantphd": [
-        "RSEnaBgpDFA",
         "kBS6eGTVfk4",
         "xmnP_J9DNcY",
         "BhOotVnJwUs",
@@ -152,7 +151,8 @@
         "awVc5evFNqQ",
         "WIU3Wp-Pfz4",
         "aE9YQJIGeWg",
-        "lVDwTw1LuzA"
+        "lVDwTw1LuzA",
+        "-EUt43seDnw"
     ],
     "@plantgeezer": [
         "iaBQv8rxT0M",
@@ -1001,7 +1001,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "-EUt43seDnw": {
+            "message": "Hey <@&1399648272125267978> **Chris Bryant, PhD.** started a livestream now!\nhttps://www.youtube.com/watch?v=-EUt43seDnw",
+            "sent_at": 1798833684.7234294
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
