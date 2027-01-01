@@ -217,7 +217,6 @@
         "yCoujY9xcy0"
     ],
     "@VeganStonerLady": [
-        "ieATi4Dbao8",
         "3eKefF6WgfY",
         "8LZAyEtk-8Y",
         "9bQcO2J3Kew",
@@ -236,7 +235,8 @@
         "x3XqiCtdPI8",
         "BoRmb-ZUyRk",
         "MJFvbwU8M_o",
-        "BrC2FHBRxho"
+        "BrC2FHBRxho",
+        "96Vq8AqNCMc"
     ],
     "@jemlettuce": [
         "cm9Z3fwe4mI",
@@ -1000,7 +1000,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "96Vq8AqNCMc": {
+            "message": "Hey <@&1399648272125267978> **Vegan Stoner Lady** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=96Vq8AqNCMc",
+            "sent_at": 1798810285.1599236
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
