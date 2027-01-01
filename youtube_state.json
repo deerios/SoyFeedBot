@@ -45,7 +45,6 @@
         "@jenveganschenk": "UUCutpTzhbhemmI5_65MIt1w"
     },
     "@DannyIshay": [
-        "kmivFX2FKC0",
         "uMZfaTD5QVE",
         "m1YKffcOw3I",
         "WwUEartVEaw",
@@ -64,7 +63,8 @@
         "kt14tS1SWx4",
         "pyf4qFukQDU",
         "rSU0HAqWWhw",
-        "ckvPn-qY1Hc"
+        "ckvPn-qY1Hc",
+        "wTV_zQ-8udY"
     ],
     "@VirtuePostMortem": [
         "ikvIg6zeZ5A",
@@ -1000,7 +1000,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "wTV_zQ-8udY": {
+            "message": "Hey <@&1399648272125267978> **Danny Ishay** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=wTV_zQ-8udY",
+            "sent_at": 1798815689.4470043
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
