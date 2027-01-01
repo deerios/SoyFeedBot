@@ -975,7 +975,7 @@
             "kKzBSAIGvQo"
         ]
     },
-    "_last_shorts_check": 1798759303.3181322,
+    "_last_shorts_check": 1798761691.4956641,
     "@standbesidejordan": [
         "w4ZhgxYEmrI",
         "4RLtwTZoKY4",
@@ -1000,7 +1000,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "yMBpg9bQ69g": {
+            "message": "Hey <@&1399648272125267978> **Raven TW** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=yMBpg9bQ69g",
+            "sent_at": 1798761688.5543008
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
@@ -1017,7 +1022,8 @@
         "CWWbbAjQL3o",
         "ondrImfKf1s",
         "yJlqM6Idz3Q",
-        "SSMD7p3LCT0"
+        "SSMD7p3LCT0",
+        "yMBpg9bQ69g"
     ],
     "@sustainablysam": [
         "9ZqcZ_gHniE",
