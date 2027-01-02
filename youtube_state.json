@@ -111,7 +111,6 @@
         "5d5_cws7Yko"
     ],
     "@jadeforjustice": [
-        "WbkPE8Kd5FY",
         "CP3d2rhovgk",
         "S1W4vj4q64g",
         "j27jk5Xyflc",
@@ -130,7 +129,8 @@
         "gCrYXlsSyEU",
         "wnnLVusdvBI",
         "W-0ASboCV4I",
-        "MYAauhUaRP8"
+        "MYAauhUaRP8",
+        "WL40bJSbnV4"
     ],
     "@chrisbryantphd": [
         "kBS6eGTVfk4",
@@ -1002,7 +1002,12 @@
         "fhUcXQBecO8",
         "9WmN390yoKw"
     ],
-    "_pending_verification": {},
+    "_pending_verification": {
+        "WL40bJSbnV4": {
+            "message": "Hey <@&1399648272125267978> **JadeForJustice** uploaded a new YouTube video!\nhttps://www.youtube.com/watch?v=WL40bJSbnV4",
+            "sent_at": 1798860084.2757494
+        }
+    },
     "@raventwtw": [
         "hPtU0o7qVvo",
         "pKU4chNgeKY",
